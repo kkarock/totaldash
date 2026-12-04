@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>학생 정보 총망라</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="config.js"></script>
+  <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">학생 정보 총망라</div>
+    <nav class="maintabs" id="maintabs">
+      <button data-main="student" class="active">학생검색</button>
+      <button data-main="shortcut">바로가기</button>
+    </nav>
+    <div class="topright">
+      <span id="modeBadge" class="badge hidden">데모 모드 (가짜 데이터)</span>
+      <span id="teacherName" class="teacher"></span>
+      <button id="btnRefresh" class="btn" title="다른 선생님이 쓴 메모·관심학과를 다시 불러옵니다">새로고침</button>
+      <button id="btnLogin" class="btn primary hidden">학교 구글 계정으로 로그인</button>
+      <button id="btnLogout" class="btn hidden">로그아웃</button>
+    </div>
+  </header>
+
+  <div id="saveBanner" class="banner hidden"></div>
+
+  <div class="layout">
+    <main id="main" class="main">
+      <section id="loginView" class="center-card hidden">
+        <h2>학교 구글 계정으로 로그인하세요</h2>
+        <p>공유받은 선생님 계정으로 로그인하면 학생 자료가 열립니다.<br>공유받지 않은 계정은 자료를 볼 수 없습니다.</p>
+        <button id="btnLogin2" class="btn primary big">로그인</button>
+        <p id="loginMsg" class="muted"></p>
+      </section>
+      <section id="studentView" class="view"></section>
+      <section id="shortcutView" class="view hidden"></section>
+    </main>
+
+    <aside id="memoPanel" class="memo collapsed" aria-label="메모창">
+      <button id="memoToggle" class="memo-toggle" title="메모창 열기/닫기"><span>메모</span></button>
+      <div class="memo-body">
+        <div class="memo-head">
+          <strong>메모</strong>
+          <button id="memoClose" class="btn small">닫기</button>
+        </div>
+        <div class="memo-ctx">
+          <label>학생 <select id="memoStudent"></select></label>
+          <label>탭 <input id="memoTab" readonly></label>
+          <label>항목 <input id="memoItem" placeholder="화면의 항목을 누르면 자동 입력"></label>
+        </div>
+        <textarea id="memoText" rows="6" placeholder="메모를 입력하세요"></textarea>
+        <div class="memo-actions">
+          <button id="memoSave" class="btn primary">저장</button>
+          <span id="memoEditing" class="muted"></span>
+        </div>
+        <h4>이 학생의 최근 메모</h4>
+        <div id="memoList" class="memo-list"></div>
+      </div>
+    </aside>
+  </div>
+
+  <div id="modal" class="modal hidden" role="dialog" aria-modal="true">
+    <div class="modal-box">
+      <div class="modal-head"><strong id="modalTitle"></strong><button id="modalClose" class="btn small">닫기</button></div>
+      <div id="modalBody" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
