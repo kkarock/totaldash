@@ -1,0 +1,49 @@
+{
+ "meta": {
+  "generatedAt": "2026-12-03T00:31:05.133Z",
+  "note": "데모용 가짜 분류"
+ },
+ "items": [
+  {
+   "univ": "예시대학교",
+   "year": 2028,
+   "category": "교과",
+   "track": "지역균형(예시)",
+   "minReq": "3개 영역 등급 합 6 이내",
+   "hasMin": true,
+   "minStrength": 2,
+   "minStrengthLoose": 2,
+   "interview": "없음",
+   "opportunity": false,
+   "qualitative": true,
+   "qualitativeDesc": "교과 정성평가 20%"
+  },
+  {
+   "univ": "샘플대학교",
+   "year": 2028,
+   "category": "종합",
+   "track": "면접형(예시)",
+   "minReq": "적용하지 않음",
+   "hasMin": false,
+   "interview": "있음",
+   "interviewTiming": "수능 전",
+   "interviewDate": "11월 초",
+   "opportunity": false
+  },
+  {
+   "univ": "테스트대학교",
+   "year": 2028,
+   "category": "종합",
+   "track": "기회균형(예시)",
+   "minReq": "2개 영역 등급 합 5 이내",
+   "hasMin": true,
+   "minStrength": 2.5,
+   "minStrengthLoose": 2.5,
+   "interview": "있음",
+   "interviewTiming": "수능 후",
+   "interviewDate": "12월",
+   "opportunity": true,
+   "eligibility": "기초생활수급자 등"
+  }
+ ]
+}

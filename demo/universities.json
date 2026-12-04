@@ -1,0 +1,326 @@
+{
+ "meta": {
+  "generatedAt": "2026-12-03T00:31:05.133Z",
+  "note": "데모용 가짜 데이터 — 실제 학생과 무관"
+ },
+ "universities": [
+  {
+   "name": "예시대학교",
+   "region": "서울",
+   "group": "서울 소재",
+   "summary": "예시대학교는 데모용 가상 대학입니다.",
+   "admissionGuideUrl": "https://example.com",
+   "homepageUrl": "https://example.com",
+   "features": [
+    "가상 특징 1",
+    "가상 특징 2"
+   ],
+   "sources": [
+    {
+     "url": "https://example.com",
+     "title": "예시",
+     "checked": "2026-12-02"
+    }
+   ],
+   "depts": [
+    {
+     "name": "컴퓨터공학과",
+     "college": "가상대학",
+     "curriculum": [
+      "개론",
+      "심화"
+     ],
+     "talent": "가상 인재상",
+     "features": [
+      "특징"
+     ],
+     "careers": [
+      "진로 A",
+      "진로 B"
+     ],
+     "sources": []
+    },
+    {
+     "name": "생명과학과",
+     "college": "가상대학",
+     "curriculum": [
+      "개론",
+      "심화"
+     ],
+     "talent": "가상 인재상",
+     "features": [
+      "특징"
+     ],
+     "careers": [
+      "진로 A",
+      "진로 B"
+     ],
+     "sources": []
+    },
+    {
+     "name": "경영학과",
+     "college": "가상대학",
+     "curriculum": [
+      "개론",
+      "심화"
+     ],
+     "talent": "가상 인재상",
+     "features": [
+      "특징"
+     ],
+     "careers": [
+      "진로 A",
+      "진로 B"
+     ],
+     "sources": []
+    },
+    {
+     "name": "화학과",
+     "college": "가상대학",
+     "curriculum": [
+      "개론",
+      "심화"
+     ],
+     "talent": "가상 인재상",
+     "features": [
+      "특징"
+     ],
+     "careers": [
+      "진로 A",
+      "진로 B"
+     ],
+     "sources": []
+    },
+    {
+     "name": "간호학과",
+     "college": "가상대학",
+     "curriculum": [
+      "개론",
+      "심화"
+     ],
+     "talent": "가상 인재상",
+     "features": [
+      "특징"
+     ],
+     "careers": [
+      "진로 A",
+      "진로 B"
+     ],
+     "sources": []
+    }
+   ]
+  },
+  {
+   "name": "샘플대학교",
+   "region": "서울",
+   "group": "서울 소재",
+   "summary": "샘플대학교는 데모용 가상 대학입니다.",
+   "admissionGuideUrl": "https://example.com",
+   "homepageUrl": "https://example.com",
+   "features": [
+    "가상 특징 1",
+    "가상 특징 2"
+   ],
+   "sources": [
+    {
+     "url": "https://example.com",
+     "title": "예시",
+     "checked": "2026-12-02"
+    }
+   ],
+   "depts": [
+    {
+     "name": "컴퓨터공학과",
+     "college": "가상대학",
+     "curriculum": [
+      "개론",
+      "심화"
+     ],
+     "talent": "가상 인재상",
+     "features": [
+      "특징"
+     ],
+     "careers": [
+      "진로 A",
+      "진로 B"
+     ],
+     "sources": []
+    },
+    {
+     "name": "생명과학과",
+     "college": "가상대학",
+     "curriculum": [
+      "개론",
+      "심화"
+     ],
+     "talent": "가상 인재상",
+     "features": [
+      "특징"
+     ],
+     "careers": [
+      "진로 A",
+      "진로 B"
+     ],
+     "sources": []
+    },
+    {
+     "name": "경영학과",
+     "college": "가상대학",
+     "curriculum": [
+      "개론",
+      "심화"
+     ],
+     "talent": "가상 인재상",
+     "features": [
+      "특징"
+     ],
+     "careers": [
+      "진로 A",
+      "진로 B"
+     ],
+     "sources": []
+    },
+    {
+     "name": "화학과",
+     "college": "가상대학",
+     "curriculum": [
+      "개론",
+      "심화"
+     ],
+     "talent": "가상 인재상",
+     "features": [
+      "특징"
+     ],
+     "careers": [
+      "진로 A",
+      "진로 B"
+     ],
+     "sources": []
+    },
+    {
+     "name": "간호학과",
+     "college": "가상대학",
+     "curriculum": [
+      "개론",
+      "심화"
+     ],
+     "talent": "가상 인재상",
+     "features": [
+      "특징"
+     ],
+     "careers": [
+      "진로 A",
+      "진로 B"
+     ],
+     "sources": []
+    }
+   ]
+  },
+  {
+   "name": "테스트대학교",
+   "region": "서울",
+   "group": "서울 소재",
+   "summary": "테스트대학교는 데모용 가상 대학입니다.",
+   "admissionGuideUrl": "https://example.com",
+   "homepageUrl": "https://example.com",
+   "features": [
+    "가상 특징 1",
+    "가상 특징 2"
+   ],
+   "sources": [
+    {
+     "url": "https://example.com",
+     "title": "예시",
+     "checked": "2026-12-02"
+    }
+   ],
+   "depts": [
+    {
+     "name": "컴퓨터공학과",
+     "college": "가상대학",
+     "curriculum": [
+      "개론",
+      "심화"
+     ],
+     "talent": "가상 인재상",
+     "features": [
+      "특징"
+     ],
+     "careers": [
+      "진로 A",
+      "진로 B"
+     ],
+     "sources": []
+    },
+    {
+     "name": "생명과학과",
+     "college": "가상대학",
+     "curriculum": [
+      "개론",
+      "심화"
+     ],
+     "talent": "가상 인재상",
+     "features": [
+      "특징"
+     ],
+     "careers": [
+      "진로 A",
+      "진로 B"
+     ],
+     "sources": []
+    },
+    {
+     "name": "경영학과",
+     "college": "가상대학",
+     "curriculum": [
+      "개론",
+      "심화"
+     ],
+     "talent": "가상 인재상",
+     "features": [
+      "특징"
+     ],
+     "careers": [
+      "진로 A",
+      "진로 B"
+     ],
+     "sources": []
+    },
+    {
+     "name": "화학과",
+     "college": "가상대학",
+     "curriculum": [
+      "개론",
+      "심화"
+     ],
+     "talent": "가상 인재상",
+     "features": [
+      "특징"
+     ],
+     "careers": [
+      "진로 A",
+      "진로 B"
+     ],
+     "sources": []
+    },
+    {
+     "name": "간호학과",
+     "college": "가상대학",
+     "curriculum": [
+      "개론",
+      "심화"
+     ],
+     "talent": "가상 인재상",
+     "features": [
+      "특징"
+     ],
+     "careers": [
+      "진로 A",
+      "진로 B"
+     ],
+     "sources": []
+    }
+   ]
+  }
+ ]
+}

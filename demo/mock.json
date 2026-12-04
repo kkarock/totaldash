@@ -1,0 +1,2654 @@
+{
+ "meta": {
+  "generatedAt": "2026-12-03T00:31:05.133Z",
+  "note": "데모용 가짜 데이터 — 실제 학생과 무관"
+ },
+ "exams": [
+  {
+   "key": "2026-03",
+   "label": "3월 학력평가"
+  },
+  {
+   "key": "2026-06",
+   "label": "6월 학력평가"
+  },
+  {
+   "key": "2026-09",
+   "label": "9월 학력평가"
+  },
+  {
+   "key": "2026-10",
+   "label": "10월 학력평가"
+  }
+ ],
+ "students": {
+  "2101": {
+   "2026-03": {
+    "kor": {
+     "raw": 46,
+     "std": 98,
+     "pct": 42.79,
+     "grade": 6
+    },
+    "math": {
+     "raw": 37,
+     "std": 91,
+     "pct": 34.73,
+     "grade": 7
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 5
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 46,
+     "std": 98,
+     "pct": 40.94,
+     "grade": 6
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 46,
+     "std": 98,
+     "pct": 40.83,
+     "grade": 6
+    }
+   },
+   "2026-06": {
+    "kor": {
+     "raw": 46,
+     "std": 98,
+     "pct": 42.61,
+     "grade": 6
+    },
+    "math": {
+     "raw": 46,
+     "std": 98,
+     "pct": 42.53,
+     "grade": 6
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 5
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 37,
+     "std": 91,
+     "pct": 31.81,
+     "grade": 7
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 37,
+     "std": 91,
+     "pct": 30.13,
+     "grade": 7
+    }
+   },
+   "2026-09": {
+    "kor": {
+     "raw": 55,
+     "std": 105,
+     "pct": 52.71,
+     "grade": 5
+    },
+    "math": {
+     "raw": 55,
+     "std": 105,
+     "pct": 53.61,
+     "grade": 5
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 5
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 55,
+     "std": 105,
+     "pct": 51.18,
+     "grade": 5
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 46,
+     "std": 98,
+     "pct": 42.15,
+     "grade": 6
+    }
+   },
+   "2026-10": {
+    "kor": {
+     "raw": 55,
+     "std": 105,
+     "pct": 53.86,
+     "grade": 5
+    },
+    "math": {
+     "raw": 37,
+     "std": 91,
+     "pct": 34.58,
+     "grade": 7
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 5
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 37,
+     "std": 91,
+     "pct": 33.4,
+     "grade": 7
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 37,
+     "std": 91,
+     "pct": 30.13,
+     "grade": 7
+    }
+   }
+  },
+  "2102": {
+   "2026-03": {
+    "kor": {
+     "raw": 55,
+     "std": 105,
+     "pct": 50.61,
+     "grade": 5
+    },
+    "math": {
+     "raw": 64,
+     "std": 112,
+     "pct": 63.01,
+     "grade": 4
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 5
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 64,
+     "std": 112,
+     "pct": 60.39,
+     "grade": 4
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 55,
+     "std": 105,
+     "pct": 53.23,
+     "grade": 5
+    }
+   },
+   "2026-06": {
+    "kor": {
+     "raw": 55,
+     "std": 105,
+     "pct": 52.4,
+     "grade": 5
+    },
+    "math": {
+     "raw": 37,
+     "std": 91,
+     "pct": 30.38,
+     "grade": 7
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 5
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 55,
+     "std": 105,
+     "pct": 51.57,
+     "grade": 5
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 64,
+     "std": 112,
+     "pct": 60.03,
+     "grade": 4
+    }
+   },
+   "2026-09": {
+    "kor": {
+     "raw": 55,
+     "std": 105,
+     "pct": 50.46,
+     "grade": 5
+    },
+    "math": {
+     "raw": 64,
+     "std": 112,
+     "pct": 64.62,
+     "grade": 4
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 5
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 46,
+     "std": 98,
+     "pct": 43.82,
+     "grade": 6
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 55,
+     "std": 105,
+     "pct": 54.27,
+     "grade": 5
+    }
+   },
+   "2026-10": {
+    "kor": {
+     "raw": 37,
+     "std": 91,
+     "pct": 34,
+     "grade": 7
+    },
+    "math": {
+     "raw": 46,
+     "std": 98,
+     "pct": 42.86,
+     "grade": 6
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 5
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 55,
+     "std": 105,
+     "pct": 52.04,
+     "grade": 5
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 55,
+     "std": 105,
+     "pct": 52.47,
+     "grade": 5
+    }
+   }
+  },
+  "2103": {
+   "2026-03": {
+    "kor": {
+     "raw": 55,
+     "std": 105,
+     "pct": 52.82,
+     "grade": 5
+    },
+    "math": {
+     "raw": 55,
+     "std": 105,
+     "pct": 51.35,
+     "grade": 5
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 4
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 55,
+     "std": 105,
+     "pct": 52.17,
+     "grade": 5
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 64,
+     "std": 112,
+     "pct": 60.94,
+     "grade": 4
+    }
+   },
+   "2026-06": {
+    "kor": {
+     "raw": 55,
+     "std": 105,
+     "pct": 51.16,
+     "grade": 5
+    },
+    "math": {
+     "raw": 46,
+     "std": 98,
+     "pct": 44.11,
+     "grade": 6
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 4
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 64,
+     "std": 112,
+     "pct": 63.41,
+     "grade": 4
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 55,
+     "std": 105,
+     "pct": 50.58,
+     "grade": 5
+    }
+   },
+   "2026-09": {
+    "kor": {
+     "raw": 64,
+     "std": 112,
+     "pct": 64.6,
+     "grade": 4
+    },
+    "math": {
+     "raw": 73,
+     "std": 119,
+     "pct": 70.66,
+     "grade": 3
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 4
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 64,
+     "std": 112,
+     "pct": 60.11,
+     "grade": 4
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 55,
+     "std": 105,
+     "pct": 54.49,
+     "grade": 5
+    }
+   },
+   "2026-10": {
+    "kor": {
+     "raw": 73,
+     "std": 119,
+     "pct": 71.06,
+     "grade": 3
+    },
+    "math": {
+     "raw": 46,
+     "std": 98,
+     "pct": 43.5,
+     "grade": 6
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 4
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 73,
+     "std": 119,
+     "pct": 70.58,
+     "grade": 3
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 55,
+     "std": 105,
+     "pct": 50.08,
+     "grade": 5
+    }
+   }
+  },
+  "2104": {
+   "2026-03": {
+    "kor": {
+     "raw": 46,
+     "std": 98,
+     "pct": 40.52,
+     "grade": 6
+    },
+    "math": {
+     "raw": 37,
+     "std": 91,
+     "pct": 32.5,
+     "grade": 7
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 5
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 46,
+     "std": 98,
+     "pct": 42.12,
+     "grade": 6
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 37,
+     "std": 91,
+     "pct": 33.95,
+     "grade": 7
+    }
+   },
+   "2026-06": {
+    "kor": {
+     "raw": 46,
+     "std": 98,
+     "pct": 44.54,
+     "grade": 6
+    },
+    "math": {
+     "raw": 37,
+     "std": 91,
+     "pct": 30.95,
+     "grade": 7
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 5
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 46,
+     "std": 98,
+     "pct": 40.77,
+     "grade": 6
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 64,
+     "std": 112,
+     "pct": 64.74,
+     "grade": 4
+    }
+   },
+   "2026-09": {
+    "kor": {
+     "raw": 37,
+     "std": 91,
+     "pct": 30.28,
+     "grade": 7
+    },
+    "math": {
+     "raw": 64,
+     "std": 112,
+     "pct": 61.31,
+     "grade": 4
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 5
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 37,
+     "std": 91,
+     "pct": 34.35,
+     "grade": 7
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 37,
+     "std": 91,
+     "pct": 31.39,
+     "grade": 7
+    }
+   },
+   "2026-10": {
+    "kor": {
+     "raw": 55,
+     "std": 105,
+     "pct": 50.15,
+     "grade": 5
+    },
+    "math": {
+     "raw": 55,
+     "std": 105,
+     "pct": 52.8,
+     "grade": 5
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 5
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 64,
+     "std": 112,
+     "pct": 61.62,
+     "grade": 4
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 55,
+     "std": 105,
+     "pct": 51.13,
+     "grade": 5
+    }
+   }
+  },
+  "2105": {
+   "2026-03": {
+    "kor": {
+     "raw": 91,
+     "std": 133,
+     "pct": 93.2,
+     "grade": 1
+    },
+    "math": {
+     "raw": 91,
+     "std": 133,
+     "pct": 90.26,
+     "grade": 1
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 2
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 91,
+     "std": 133,
+     "pct": 94.18,
+     "grade": 1
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 73,
+     "std": 119,
+     "pct": 70.22,
+     "grade": 3
+    }
+   },
+   "2026-06": {
+    "kor": {
+     "raw": 73,
+     "std": 119,
+     "pct": 71.59,
+     "grade": 3
+    },
+    "math": {
+     "raw": 82,
+     "std": 126,
+     "pct": 84.54,
+     "grade": 2
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 2
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 73,
+     "std": 119,
+     "pct": 70.06,
+     "grade": 3
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 73,
+     "std": 119,
+     "pct": 71.03,
+     "grade": 3
+    }
+   },
+   "2026-09": {
+    "kor": {
+     "raw": 82,
+     "std": 126,
+     "pct": 82.14,
+     "grade": 2
+    },
+    "math": {
+     "raw": 91,
+     "std": 133,
+     "pct": 90.86,
+     "grade": 1
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 2
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 73,
+     "std": 119,
+     "pct": 73.77,
+     "grade": 3
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 91,
+     "std": 133,
+     "pct": 94.29,
+     "grade": 1
+    }
+   },
+   "2026-10": {
+    "kor": {
+     "raw": 73,
+     "std": 119,
+     "pct": 71.59,
+     "grade": 3
+    },
+    "math": {
+     "raw": 82,
+     "std": 126,
+     "pct": 81.49,
+     "grade": 2
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 2
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 91,
+     "std": 133,
+     "pct": 94.41,
+     "grade": 1
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 73,
+     "std": 119,
+     "pct": 73.39,
+     "grade": 3
+    }
+   }
+  },
+  "2106": {
+   "2026-03": {
+    "kor": {
+     "raw": 64,
+     "std": 112,
+     "pct": 61.93,
+     "grade": 4
+    },
+    "math": {
+     "raw": 64,
+     "std": 112,
+     "pct": 63.76,
+     "grade": 4
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 4
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 64,
+     "std": 112,
+     "pct": 61.92,
+     "grade": 4
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 64,
+     "std": 112,
+     "pct": 61.22,
+     "grade": 4
+    }
+   },
+   "2026-06": {
+    "kor": {
+     "raw": 55,
+     "std": 105,
+     "pct": 53.86,
+     "grade": 5
+    },
+    "math": {
+     "raw": 73,
+     "std": 119,
+     "pct": 71.27,
+     "grade": 3
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 4
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 64,
+     "std": 112,
+     "pct": 62.76,
+     "grade": 4
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 55,
+     "std": 105,
+     "pct": 52.84,
+     "grade": 5
+    }
+   },
+   "2026-09": {
+    "kor": {
+     "raw": 73,
+     "std": 119,
+     "pct": 73,
+     "grade": 3
+    },
+    "math": {
+     "raw": 64,
+     "std": 112,
+     "pct": 63.18,
+     "grade": 4
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 4
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 64,
+     "std": 112,
+     "pct": 60.81,
+     "grade": 4
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 73,
+     "std": 119,
+     "pct": 70.59,
+     "grade": 3
+    }
+   },
+   "2026-10": {
+    "kor": {
+     "raw": 73,
+     "std": 119,
+     "pct": 73.17,
+     "grade": 3
+    },
+    "math": {
+     "raw": 55,
+     "std": 105,
+     "pct": 53.22,
+     "grade": 5
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 4
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 64,
+     "std": 112,
+     "pct": 61.74,
+     "grade": 4
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 64,
+     "std": 112,
+     "pct": 60.63,
+     "grade": 4
+    }
+   }
+  },
+  "2201": {
+   "2026-03": {
+    "kor": {
+     "raw": 64,
+     "std": 112,
+     "pct": 60.19,
+     "grade": 4
+    },
+    "math": {
+     "raw": 91,
+     "std": 133,
+     "pct": 91.54,
+     "grade": 1
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 2
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 73,
+     "std": 119,
+     "pct": 74.49,
+     "grade": 3
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 73,
+     "std": 119,
+     "pct": 72.73,
+     "grade": 3
+    }
+   },
+   "2026-06": {
+    "kor": {
+     "raw": 82,
+     "std": 126,
+     "pct": 82.67,
+     "grade": 2
+    },
+    "math": {
+     "raw": 73,
+     "std": 119,
+     "pct": 70.93,
+     "grade": 3
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 2
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 73,
+     "std": 119,
+     "pct": 73.42,
+     "grade": 3
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 73,
+     "std": 119,
+     "pct": 74.76,
+     "grade": 3
+    }
+   },
+   "2026-09": {
+    "kor": {
+     "raw": 82,
+     "std": 126,
+     "pct": 80.14,
+     "grade": 2
+    },
+    "math": {
+     "raw": 73,
+     "std": 119,
+     "pct": 72.57,
+     "grade": 3
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 2
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 73,
+     "std": 119,
+     "pct": 73.46,
+     "grade": 3
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 73,
+     "std": 119,
+     "pct": 70.23,
+     "grade": 3
+    }
+   },
+   "2026-10": {
+    "kor": {
+     "raw": 73,
+     "std": 119,
+     "pct": 74.9,
+     "grade": 3
+    },
+    "math": {
+     "raw": 73,
+     "std": 119,
+     "pct": 73.4,
+     "grade": 3
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 2
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 73,
+     "std": 119,
+     "pct": 71.09,
+     "grade": 3
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 73,
+     "std": 119,
+     "pct": 72.84,
+     "grade": 3
+    }
+   }
+  },
+  "2202": {
+   "2026-03": {
+    "kor": {
+     "raw": 64,
+     "std": 112,
+     "pct": 63.11,
+     "grade": 4
+    },
+    "math": {
+     "raw": 55,
+     "std": 105,
+     "pct": 54.73,
+     "grade": 5
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 3
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 64,
+     "std": 112,
+     "pct": 64.16,
+     "grade": 4
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 55,
+     "std": 105,
+     "pct": 53.24,
+     "grade": 5
+    }
+   },
+   "2026-06": {
+    "kor": {
+     "raw": 73,
+     "std": 119,
+     "pct": 73.14,
+     "grade": 3
+    },
+    "math": {
+     "raw": 82,
+     "std": 126,
+     "pct": 81.43,
+     "grade": 2
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 3
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 82,
+     "std": 126,
+     "pct": 84.2,
+     "grade": 2
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 73,
+     "std": 119,
+     "pct": 71.2,
+     "grade": 3
+    }
+   },
+   "2026-09": {
+    "kor": {
+     "raw": 64,
+     "std": 112,
+     "pct": 61.11,
+     "grade": 4
+    },
+    "math": {
+     "raw": 73,
+     "std": 119,
+     "pct": 70.71,
+     "grade": 3
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 3
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 64,
+     "std": 112,
+     "pct": 61.54,
+     "grade": 4
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 64,
+     "std": 112,
+     "pct": 63.78,
+     "grade": 4
+    }
+   },
+   "2026-10": {
+    "kor": {
+     "raw": 82,
+     "std": 126,
+     "pct": 84.13,
+     "grade": 2
+    },
+    "math": {
+     "raw": 55,
+     "std": 105,
+     "pct": 53.84,
+     "grade": 5
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 3
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 55,
+     "std": 105,
+     "pct": 50.36,
+     "grade": 5
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 73,
+     "std": 119,
+     "pct": 70.19,
+     "grade": 3
+    }
+   }
+  },
+  "2203": {
+   "2026-03": {
+    "kor": {
+     "raw": 46,
+     "std": 98,
+     "pct": 42.76,
+     "grade": 6
+    },
+    "math": {
+     "raw": 37,
+     "std": 91,
+     "pct": 30.51,
+     "grade": 7
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 6
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 55,
+     "std": 105,
+     "pct": 50.92,
+     "grade": 5
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 37,
+     "std": 91,
+     "pct": 31.68,
+     "grade": 7
+    }
+   },
+   "2026-06": {
+    "kor": {
+     "raw": 28,
+     "std": 84,
+     "pct": 22.71,
+     "grade": 8
+    },
+    "math": {
+     "raw": 55,
+     "std": 105,
+     "pct": 52.39,
+     "grade": 5
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 6
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 46,
+     "std": 98,
+     "pct": 40.07,
+     "grade": 6
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 46,
+     "std": 98,
+     "pct": 44.09,
+     "grade": 6
+    }
+   },
+   "2026-09": {
+    "kor": {
+     "raw": 46,
+     "std": 98,
+     "pct": 41.06,
+     "grade": 6
+    },
+    "math": {
+     "raw": 55,
+     "std": 105,
+     "pct": 53.18,
+     "grade": 5
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 6
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 46,
+     "std": 98,
+     "pct": 40.65,
+     "grade": 6
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 37,
+     "std": 91,
+     "pct": 30.1,
+     "grade": 7
+    }
+   },
+   "2026-10": {
+    "kor": {
+     "raw": 28,
+     "std": 84,
+     "pct": 23.6,
+     "grade": 8
+    },
+    "math": {
+     "raw": 37,
+     "std": 91,
+     "pct": 33.35,
+     "grade": 7
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 6
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 37,
+     "std": 91,
+     "pct": 34.21,
+     "grade": 7
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 46,
+     "std": 98,
+     "pct": 43.38,
+     "grade": 6
+    }
+   }
+  },
+  "2204": {
+   "2026-03": {
+    "kor": {
+     "raw": 73,
+     "std": 119,
+     "pct": 74.8,
+     "grade": 3
+    },
+    "math": {
+     "raw": 55,
+     "std": 105,
+     "pct": 53.57,
+     "grade": 5
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 4
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 64,
+     "std": 112,
+     "pct": 63.24,
+     "grade": 4
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 55,
+     "std": 105,
+     "pct": 50.91,
+     "grade": 5
+    }
+   },
+   "2026-06": {
+    "kor": {
+     "raw": 64,
+     "std": 112,
+     "pct": 62.21,
+     "grade": 4
+    },
+    "math": {
+     "raw": 55,
+     "std": 105,
+     "pct": 53.74,
+     "grade": 5
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 4
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 64,
+     "std": 112,
+     "pct": 63.06,
+     "grade": 4
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 82,
+     "std": 126,
+     "pct": 81.48,
+     "grade": 2
+    }
+   },
+   "2026-09": {
+    "kor": {
+     "raw": 55,
+     "std": 105,
+     "pct": 52.8,
+     "grade": 5
+    },
+    "math": {
+     "raw": 82,
+     "std": 126,
+     "pct": 82.76,
+     "grade": 2
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 4
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 55,
+     "std": 105,
+     "pct": 50.06,
+     "grade": 5
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 55,
+     "std": 105,
+     "pct": 53.34,
+     "grade": 5
+    }
+   },
+   "2026-10": {
+    "kor": {
+     "raw": 64,
+     "std": 112,
+     "pct": 64.3,
+     "grade": 4
+    },
+    "math": {
+     "raw": 55,
+     "std": 105,
+     "pct": 54.59,
+     "grade": 5
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 4
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 73,
+     "std": 119,
+     "pct": 73.77,
+     "grade": 3
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 73,
+     "std": 119,
+     "pct": 73.5,
+     "grade": 3
+    }
+   }
+  },
+  "2205": {
+   "2026-03": {
+    "kor": {
+     "raw": 82,
+     "std": 126,
+     "pct": 81.54,
+     "grade": 2
+    },
+    "math": {
+     "raw": 82,
+     "std": 126,
+     "pct": 80.98,
+     "grade": 2
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 2
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 91,
+     "std": 133,
+     "pct": 91.1,
+     "grade": 1
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 82,
+     "std": 126,
+     "pct": 83.28,
+     "grade": 2
+    }
+   },
+   "2026-06": {
+    "kor": {
+     "raw": 91,
+     "std": 133,
+     "pct": 94.7,
+     "grade": 1
+    },
+    "math": {
+     "raw": 91,
+     "std": 133,
+     "pct": 90.54,
+     "grade": 1
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 2
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 73,
+     "std": 119,
+     "pct": 73.42,
+     "grade": 3
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 73,
+     "std": 119,
+     "pct": 72.9,
+     "grade": 3
+    }
+   },
+   "2026-09": {
+    "kor": {
+     "raw": 73,
+     "std": 119,
+     "pct": 70.3,
+     "grade": 3
+    },
+    "math": {
+     "raw": 91,
+     "std": 133,
+     "pct": 90.83,
+     "grade": 1
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 2
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 82,
+     "std": 126,
+     "pct": 81.63,
+     "grade": 2
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 91,
+     "std": 133,
+     "pct": 90.16,
+     "grade": 1
+    }
+   },
+   "2026-10": {
+    "kor": {
+     "raw": 91,
+     "std": 133,
+     "pct": 92.55,
+     "grade": 1
+    },
+    "math": {
+     "raw": 73,
+     "std": 119,
+     "pct": 70.77,
+     "grade": 3
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 2
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 82,
+     "std": 126,
+     "pct": 83.14,
+     "grade": 2
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 91,
+     "std": 133,
+     "pct": 94.59,
+     "grade": 1
+    }
+   }
+  },
+  "2206": {
+   "2026-03": {
+    "kor": {
+     "raw": 55,
+     "std": 105,
+     "pct": 51.94,
+     "grade": 5
+    },
+    "math": {
+     "raw": 64,
+     "std": 112,
+     "pct": 62.49,
+     "grade": 4
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 5
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 64,
+     "std": 112,
+     "pct": 62.65,
+     "grade": 4
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 64,
+     "std": 112,
+     "pct": 60.12,
+     "grade": 4
+    }
+   },
+   "2026-06": {
+    "kor": {
+     "raw": 46,
+     "std": 98,
+     "pct": 42.81,
+     "grade": 6
+    },
+    "math": {
+     "raw": 46,
+     "std": 98,
+     "pct": 44.29,
+     "grade": 6
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 5
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 55,
+     "std": 105,
+     "pct": 53.71,
+     "grade": 5
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 46,
+     "std": 98,
+     "pct": 41.93,
+     "grade": 6
+    }
+   },
+   "2026-09": {
+    "kor": {
+     "raw": 46,
+     "std": 98,
+     "pct": 41.87,
+     "grade": 6
+    },
+    "math": {
+     "raw": 64,
+     "std": 112,
+     "pct": 60.15,
+     "grade": 4
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 5
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 64,
+     "std": 112,
+     "pct": 60.5,
+     "grade": 4
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 73,
+     "std": 119,
+     "pct": 72.89,
+     "grade": 3
+    }
+   },
+   "2026-10": {
+    "kor": {
+     "raw": 55,
+     "std": 105,
+     "pct": 51,
+     "grade": 5
+    },
+    "math": {
+     "raw": 73,
+     "std": 119,
+     "pct": 70.21,
+     "grade": 3
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 5
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 55,
+     "std": 105,
+     "pct": 54.84,
+     "grade": 5
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 46,
+     "std": 98,
+     "pct": 44.1,
+     "grade": 6
+    }
+   }
+  },
+  "2301": {
+   "2026-03": {
+    "kor": {
+     "raw": 37,
+     "std": 91,
+     "pct": 32.21,
+     "grade": 7
+    },
+    "math": {
+     "raw": 46,
+     "std": 98,
+     "pct": 41.03,
+     "grade": 6
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 6
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 37,
+     "std": 91,
+     "pct": 30.46,
+     "grade": 7
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 46,
+     "std": 98,
+     "pct": 43.31,
+     "grade": 6
+    }
+   },
+   "2026-06": {
+    "kor": {
+     "raw": 55,
+     "std": 105,
+     "pct": 52.82,
+     "grade": 5
+    },
+    "math": {
+     "raw": 37,
+     "std": 91,
+     "pct": 30.1,
+     "grade": 7
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 6
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 37,
+     "std": 91,
+     "pct": 31.22,
+     "grade": 7
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 46,
+     "std": 98,
+     "pct": 40.17,
+     "grade": 6
+    }
+   },
+   "2026-09": {
+    "kor": {
+     "raw": 37,
+     "std": 91,
+     "pct": 33.12,
+     "grade": 7
+    },
+    "math": {
+     "raw": 55,
+     "std": 105,
+     "pct": 53.07,
+     "grade": 5
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 6
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 46,
+     "std": 98,
+     "pct": 42.58,
+     "grade": 6
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 46,
+     "std": 98,
+     "pct": 44.82,
+     "grade": 6
+    }
+   },
+   "2026-10": {
+    "kor": {
+     "raw": 37,
+     "std": 91,
+     "pct": 34.79,
+     "grade": 7
+    },
+    "math": {
+     "raw": 37,
+     "std": 91,
+     "pct": 30.26,
+     "grade": 7
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 6
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 55,
+     "std": 105,
+     "pct": 52.51,
+     "grade": 5
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 46,
+     "std": 98,
+     "pct": 40.63,
+     "grade": 6
+    }
+   }
+  },
+  "2302": {
+   "2026-03": {
+    "kor": {
+     "raw": 64,
+     "std": 112,
+     "pct": 63.72,
+     "grade": 4
+    },
+    "math": {
+     "raw": 55,
+     "std": 105,
+     "pct": 51.32,
+     "grade": 5
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 4
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 73,
+     "std": 119,
+     "pct": 70.48,
+     "grade": 3
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 64,
+     "std": 112,
+     "pct": 64.68,
+     "grade": 4
+    }
+   },
+   "2026-06": {
+    "kor": {
+     "raw": 55,
+     "std": 105,
+     "pct": 54.1,
+     "grade": 5
+    },
+    "math": {
+     "raw": 46,
+     "std": 98,
+     "pct": 44.27,
+     "grade": 6
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 4
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 55,
+     "std": 105,
+     "pct": 51.65,
+     "grade": 5
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 55,
+     "std": 105,
+     "pct": 53.76,
+     "grade": 5
+    }
+   },
+   "2026-09": {
+    "kor": {
+     "raw": 55,
+     "std": 105,
+     "pct": 52.55,
+     "grade": 5
+    },
+    "math": {
+     "raw": 55,
+     "std": 105,
+     "pct": 53.51,
+     "grade": 5
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 4
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 55,
+     "std": 105,
+     "pct": 50.89,
+     "grade": 5
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 46,
+     "std": 98,
+     "pct": 43.64,
+     "grade": 6
+    }
+   },
+   "2026-10": {
+    "kor": {
+     "raw": 64,
+     "std": 112,
+     "pct": 61.87,
+     "grade": 4
+    },
+    "math": {
+     "raw": 73,
+     "std": 119,
+     "pct": 74.26,
+     "grade": 3
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 4
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 64,
+     "std": 112,
+     "pct": 61.81,
+     "grade": 4
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 46,
+     "std": 98,
+     "pct": 43.51,
+     "grade": 6
+    }
+   }
+  },
+  "2303": {
+   "2026-03": {
+    "kor": {
+     "raw": 46,
+     "std": 98,
+     "pct": 42.11,
+     "grade": 6
+    },
+    "math": {
+     "raw": 55,
+     "std": 105,
+     "pct": 54.54,
+     "grade": 5
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 5
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 46,
+     "std": 98,
+     "pct": 43.55,
+     "grade": 6
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 46,
+     "std": 98,
+     "pct": 41.69,
+     "grade": 6
+    }
+   },
+   "2026-06": {
+    "kor": {
+     "raw": 46,
+     "std": 98,
+     "pct": 43.65,
+     "grade": 6
+    },
+    "math": {
+     "raw": 64,
+     "std": 112,
+     "pct": 62.61,
+     "grade": 4
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 5
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 64,
+     "std": 112,
+     "pct": 62.39,
+     "grade": 4
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 55,
+     "std": 105,
+     "pct": 53.6,
+     "grade": 5
+    }
+   },
+   "2026-09": {
+    "kor": {
+     "raw": 55,
+     "std": 105,
+     "pct": 50.07,
+     "grade": 5
+    },
+    "math": {
+     "raw": 37,
+     "std": 91,
+     "pct": 34.52,
+     "grade": 7
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 5
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 46,
+     "std": 98,
+     "pct": 42.56,
+     "grade": 6
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 55,
+     "std": 105,
+     "pct": 52.68,
+     "grade": 5
+    }
+   },
+   "2026-10": {
+    "kor": {
+     "raw": 46,
+     "std": 98,
+     "pct": 44.14,
+     "grade": 6
+    },
+    "math": {
+     "raw": 55,
+     "std": 105,
+     "pct": 53.41,
+     "grade": 5
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 5
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 46,
+     "std": 98,
+     "pct": 43.53,
+     "grade": 6
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 46,
+     "std": 98,
+     "pct": 44.09,
+     "grade": 6
+    }
+   }
+  },
+  "2304": {
+   "2026-03": {
+    "kor": {
+     "raw": 46,
+     "std": 98,
+     "pct": 40.95,
+     "grade": 6
+    },
+    "math": {
+     "raw": 46,
+     "std": 98,
+     "pct": 42.56,
+     "grade": 6
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 5
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 46,
+     "std": 98,
+     "pct": 41.26,
+     "grade": 6
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 46,
+     "std": 98,
+     "pct": 40.76,
+     "grade": 6
+    }
+   },
+   "2026-06": {
+    "kor": {
+     "raw": 46,
+     "std": 98,
+     "pct": 42.06,
+     "grade": 6
+    },
+    "math": {
+     "raw": 55,
+     "std": 105,
+     "pct": 50.19,
+     "grade": 5
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 5
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 64,
+     "std": 112,
+     "pct": 62.53,
+     "grade": 4
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 46,
+     "std": 98,
+     "pct": 44.32,
+     "grade": 6
+    }
+   },
+   "2026-09": {
+    "kor": {
+     "raw": 55,
+     "std": 105,
+     "pct": 52.75,
+     "grade": 5
+    },
+    "math": {
+     "raw": 46,
+     "std": 98,
+     "pct": 42.49,
+     "grade": 6
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 5
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 46,
+     "std": 98,
+     "pct": 43.32,
+     "grade": 6
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 55,
+     "std": 105,
+     "pct": 52.5,
+     "grade": 5
+    }
+   },
+   "2026-10": {
+    "kor": {
+     "raw": 55,
+     "std": 105,
+     "pct": 51.58,
+     "grade": 5
+    },
+    "math": {
+     "raw": 64,
+     "std": 112,
+     "pct": 62.47,
+     "grade": 4
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 5
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 55,
+     "std": 105,
+     "pct": 51.93,
+     "grade": 5
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 46,
+     "std": 98,
+     "pct": 42.69,
+     "grade": 6
+    }
+   }
+  },
+  "2305": {
+   "2026-03": {
+    "kor": {
+     "raw": 46,
+     "std": 98,
+     "pct": 42.22,
+     "grade": 6
+    },
+    "math": {
+     "raw": 37,
+     "std": 91,
+     "pct": 32.17,
+     "grade": 7
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 5
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 46,
+     "std": 98,
+     "pct": 41.06,
+     "grade": 6
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 55,
+     "std": 105,
+     "pct": 52.17,
+     "grade": 5
+    }
+   },
+   "2026-06": {
+    "kor": {
+     "raw": 37,
+     "std": 91,
+     "pct": 31.42,
+     "grade": 7
+    },
+    "math": {
+     "raw": 37,
+     "std": 91,
+     "pct": 31.01,
+     "grade": 7
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 5
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 55,
+     "std": 105,
+     "pct": 54.41,
+     "grade": 5
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 46,
+     "std": 98,
+     "pct": 44.67,
+     "grade": 6
+    }
+   },
+   "2026-09": {
+    "kor": {
+     "raw": 37,
+     "std": 91,
+     "pct": 34.41,
+     "grade": 7
+    },
+    "math": {
+     "raw": 46,
+     "std": 98,
+     "pct": 41.27,
+     "grade": 6
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 5
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 46,
+     "std": 98,
+     "pct": 41.06,
+     "grade": 6
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 37,
+     "std": 91,
+     "pct": 33.21,
+     "grade": 7
+    }
+   },
+   "2026-10": {
+    "kor": {
+     "raw": 46,
+     "std": 98,
+     "pct": 43.94,
+     "grade": 6
+    },
+    "math": {
+     "raw": 46,
+     "std": 98,
+     "pct": 44.9,
+     "grade": 6
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 5
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 55,
+     "std": 105,
+     "pct": 54.21,
+     "grade": 5
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 46,
+     "std": 98,
+     "pct": 43.05,
+     "grade": 6
+    }
+   }
+  },
+  "2306": {
+   "2026-03": {
+    "kor": {
+     "raw": 64,
+     "std": 112,
+     "pct": 60.08,
+     "grade": 4
+    },
+    "math": {
+     "raw": 73,
+     "std": 119,
+     "pct": 71.33,
+     "grade": 3
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 3
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 73,
+     "std": 119,
+     "pct": 71.84,
+     "grade": 3
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 73,
+     "std": 119,
+     "pct": 72.55,
+     "grade": 3
+    }
+   },
+   "2026-06": {
+    "kor": {
+     "raw": 64,
+     "std": 112,
+     "pct": 60.91,
+     "grade": 4
+    },
+    "math": {
+     "raw": 64,
+     "std": 112,
+     "pct": 62.27,
+     "grade": 4
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 3
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 73,
+     "std": 119,
+     "pct": 74.61,
+     "grade": 3
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 64,
+     "std": 112,
+     "pct": 64.22,
+     "grade": 4
+    }
+   },
+   "2026-09": {
+    "kor": {
+     "raw": 82,
+     "std": 126,
+     "pct": 84.82,
+     "grade": 2
+    },
+    "math": {
+     "raw": 82,
+     "std": 126,
+     "pct": 83.99,
+     "grade": 2
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 3
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 73,
+     "std": 119,
+     "pct": 71.03,
+     "grade": 3
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 73,
+     "std": 119,
+     "pct": 72.69,
+     "grade": 3
+    }
+   },
+   "2026-10": {
+    "kor": {
+     "raw": 64,
+     "std": 112,
+     "pct": 60.47,
+     "grade": 4
+    },
+    "math": {
+     "raw": 64,
+     "std": 112,
+     "pct": 61.96,
+     "grade": 4
+    },
+    "eng": {
+     "raw": 80,
+     "grade": 3
+    },
+    "hist": {
+     "raw": 40,
+     "grade": 2
+    },
+    "inq1": {
+     "subj": "사회",
+     "raw": 64,
+     "std": 112,
+     "pct": 63.96,
+     "grade": 4
+    },
+    "inq2": {
+     "subj": "과학",
+     "raw": 64,
+     "std": 112,
+     "pct": 62.93,
+     "grade": 4
+    }
+   }
+  }
+ }
+}

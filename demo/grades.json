@@ -1,0 +1,1952 @@
+{
+ "meta": {
+  "generatedAt": "2026-12-03T00:31:05.133Z",
+  "note": "데모용 가짜 데이터 — 실제 학생과 무관"
+ },
+ "students": {
+  "2101": {
+   "sem": {
+    "1-1": 3.94,
+    "1-2": 4.04,
+    "2-1-1차": 4.01,
+    "2-1-2차": 3.86,
+    "2-1": 3.59,
+    "2-2-1차": 3.45
+   },
+   "subjects": [
+    {
+     "sem": "2-1",
+     "name": "문학",
+     "credits": 4,
+     "courseAvg": 79.4,
+     "grade": 4,
+     "score": 75.93
+    },
+    {
+     "sem": "2-1",
+     "name": "대수",
+     "credits": 4,
+     "courseAvg": 70.2,
+     "grade": 3,
+     "score": 76.2
+    },
+    {
+     "sem": "2-1",
+     "name": "영어1",
+     "credits": 4,
+     "courseAvg": 73.3,
+     "grade": 4,
+     "score": 82.35
+    },
+    {
+     "sem": "2-1",
+     "name": "물리학",
+     "credits": 3,
+     "courseAvg": 73.1,
+     "grade": 3,
+     "score": 84.86
+    },
+    {
+     "sem": "2-1",
+     "name": "화학",
+     "credits": 3,
+     "courseAvg": 74.1,
+     "grade": 4,
+     "score": 73.4
+    },
+    {
+     "sem": "2-1",
+     "name": "사회와 문화",
+     "credits": 3,
+     "courseAvg": 75.9,
+     "grade": 4,
+     "score": 76.91
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "독서와 작문",
+     "credits": 4,
+     "courseAvg": 64.9,
+     "grade": 3,
+     "score": 65.59
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "미적분Ⅰ",
+     "credits": 4,
+     "courseAvg": 54.7,
+     "grade": 5,
+     "score": 99.71
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "영어Ⅱ",
+     "credits": 4,
+     "courseAvg": 55.5,
+     "grade": 4,
+     "score": 93.61
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "역학과 에너지",
+     "credits": 3,
+     "courseAvg": 63.6,
+     "grade": 4,
+     "score": 59.98
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "세포와 물질대사",
+     "credits": 3,
+     "courseAvg": 58.8,
+     "grade": 4,
+     "score": 56.77
+    }
+   ],
+   "cumulativeBasis": "1-1 ~ 2-1 학기말",
+   "rank2_2_1": 81,
+   "cumulative": 3.86
+  },
+  "2102": {
+   "sem": {
+    "1-1": 3.37,
+    "1-2": 3.47,
+    "2-1-1차": 3.6,
+    "2-1-2차": 2.92,
+    "2-1": 2.99,
+    "2-2-1차": 2.95
+   },
+   "subjects": [
+    {
+     "sem": "2-1",
+     "name": "문학",
+     "credits": 4,
+     "courseAvg": 79.4,
+     "grade": 2,
+     "score": 60.38
+    },
+    {
+     "sem": "2-1",
+     "name": "대수",
+     "credits": 4,
+     "courseAvg": 70.2,
+     "grade": 3,
+     "score": 97.83
+    },
+    {
+     "sem": "2-1",
+     "name": "영어1",
+     "credits": 4,
+     "courseAvg": 73.3,
+     "grade": 3,
+     "score": 65.35
+    },
+    {
+     "sem": "2-1",
+     "name": "물리학",
+     "credits": 3,
+     "courseAvg": 73.1,
+     "grade": 3,
+     "score": 87
+    },
+    {
+     "sem": "2-1",
+     "name": "화학",
+     "credits": 3,
+     "courseAvg": 74.1,
+     "grade": 3,
+     "score": 78.25
+    },
+    {
+     "sem": "2-1",
+     "name": "사회와 문화",
+     "credits": 3,
+     "courseAvg": 75.9,
+     "grade": 4,
+     "score": 76.9
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "독서와 작문",
+     "credits": 4,
+     "courseAvg": 64.9,
+     "grade": 4,
+     "score": 88.72
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "미적분Ⅰ",
+     "credits": 4,
+     "courseAvg": 54.7,
+     "grade": 3,
+     "score": 70.82
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "영어Ⅱ",
+     "credits": 4,
+     "courseAvg": 55.5,
+     "grade": 2,
+     "score": 61.51
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "역학과 에너지",
+     "credits": 3,
+     "courseAvg": 63.6,
+     "grade": 4,
+     "score": 98.72
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "세포와 물질대사",
+     "credits": 3,
+     "courseAvg": 58.8,
+     "grade": 3,
+     "score": 96.28
+    }
+   ],
+   "cumulativeBasis": "1-1 ~ 2-1 학기말",
+   "rank2_2_1": 12,
+   "cumulative": 3.28
+  },
+  "2103": {
+   "sem": {
+    "1-1": 2.88,
+    "1-2": 2.83,
+    "2-1-1차": 2.81,
+    "2-1-2차": 2.89,
+    "2-1": 3.01,
+    "2-2-1차": 2.98
+   },
+   "subjects": [
+    {
+     "sem": "2-1",
+     "name": "문학",
+     "credits": 4,
+     "courseAvg": 79.4,
+     "grade": 3,
+     "score": 79.48
+    },
+    {
+     "sem": "2-1",
+     "name": "대수",
+     "credits": 4,
+     "courseAvg": 70.2,
+     "grade": 4,
+     "score": 99
+    },
+    {
+     "sem": "2-1",
+     "name": "영어1",
+     "credits": 4,
+     "courseAvg": 73.3,
+     "grade": 2,
+     "score": 63.17
+    },
+    {
+     "sem": "2-1",
+     "name": "물리학",
+     "credits": 3,
+     "courseAvg": 73.1,
+     "grade": 2,
+     "score": 95.31
+    },
+    {
+     "sem": "2-1",
+     "name": "화학",
+     "credits": 3,
+     "courseAvg": 74.1,
+     "grade": 3,
+     "score": 89.52
+    },
+    {
+     "sem": "2-1",
+     "name": "사회와 문화",
+     "credits": 3,
+     "courseAvg": 75.9,
+     "grade": 4,
+     "score": 91.48
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "독서와 작문",
+     "credits": 4,
+     "courseAvg": 64.9,
+     "grade": 2,
+     "score": 61.91
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "미적분Ⅰ",
+     "credits": 4,
+     "courseAvg": 54.7,
+     "grade": 3,
+     "score": 55.21
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "영어Ⅱ",
+     "credits": 4,
+     "courseAvg": 55.5,
+     "grade": 4,
+     "score": 90.01
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "역학과 에너지",
+     "credits": 3,
+     "courseAvg": 63.6,
+     "grade": 3,
+     "score": 85.57
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "세포와 물질대사",
+     "credits": 3,
+     "courseAvg": 58.8,
+     "grade": 3,
+     "score": 72.15
+    }
+   ],
+   "cumulativeBasis": "1-1 ~ 2-1 학기말",
+   "rank2_2_1": 109,
+   "cumulative": 2.91
+  },
+  "2104": {
+   "sem": {
+    "1-1": 3.51,
+    "1-2": 3.64,
+    "2-1-1차": 3.14,
+    "2-1-2차": 3.3,
+    "2-1": 3.61,
+    "2-2-1차": 3.8
+   },
+   "subjects": [
+    {
+     "sem": "2-1",
+     "name": "문학",
+     "credits": 4,
+     "courseAvg": 79.4,
+     "grade": 4,
+     "score": 91.1
+    },
+    {
+     "sem": "2-1",
+     "name": "대수",
+     "credits": 4,
+     "courseAvg": 70.2,
+     "grade": 4,
+     "score": 89.35
+    },
+    {
+     "sem": "2-1",
+     "name": "영어1",
+     "credits": 4,
+     "courseAvg": 73.3,
+     "grade": 4,
+     "score": 64.01
+    },
+    {
+     "sem": "2-1",
+     "name": "물리학",
+     "credits": 3,
+     "courseAvg": 73.1,
+     "grade": 3,
+     "score": 84.53
+    },
+    {
+     "sem": "2-1",
+     "name": "화학",
+     "credits": 3,
+     "courseAvg": 74.1,
+     "grade": 3,
+     "score": 83.25
+    },
+    {
+     "sem": "2-1",
+     "name": "사회와 문화",
+     "credits": 3,
+     "courseAvg": 75.9,
+     "grade": 3,
+     "score": 68.92
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "독서와 작문",
+     "credits": 4,
+     "courseAvg": 64.9,
+     "grade": 4,
+     "score": 81.47
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "미적분Ⅰ",
+     "credits": 4,
+     "courseAvg": 54.7,
+     "grade": 4,
+     "score": 61.97
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "영어Ⅱ",
+     "credits": 4,
+     "courseAvg": 55.5,
+     "grade": 4,
+     "score": 52.64
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "역학과 에너지",
+     "credits": 3,
+     "courseAvg": 63.6,
+     "grade": 4,
+     "score": 70.34
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "세포와 물질대사",
+     "credits": 3,
+     "courseAvg": 58.8,
+     "grade": 4,
+     "score": 82.98
+    }
+   ],
+   "cumulativeBasis": "1-1 ~ 2-1 학기말",
+   "rank2_2_1": 61,
+   "cumulative": 3.59
+  },
+  "2105": {
+   "sem": {
+    "1-1": 1,
+    "1-2": 1,
+    "2-1-1차": 1.27,
+    "2-1-2차": 1.14,
+    "2-1": 1.41,
+    "2-2-1차": 1.35
+   },
+   "subjects": [
+    {
+     "sem": "2-1",
+     "name": "문학",
+     "credits": 4,
+     "courseAvg": 79.4,
+     "grade": 2,
+     "score": 75.52
+    },
+    {
+     "sem": "2-1",
+     "name": "대수",
+     "credits": 4,
+     "courseAvg": 70.2,
+     "grade": 1,
+     "score": 98.61
+    },
+    {
+     "sem": "2-1",
+     "name": "영어1",
+     "credits": 4,
+     "courseAvg": 73.3,
+     "grade": 2,
+     "score": 98.48
+    },
+    {
+     "sem": "2-1",
+     "name": "물리학",
+     "credits": 3,
+     "courseAvg": 73.1,
+     "grade": 2,
+     "score": 84.13
+    },
+    {
+     "sem": "2-1",
+     "name": "화학",
+     "credits": 3,
+     "courseAvg": 74.1,
+     "grade": 2,
+     "score": 66.85
+    },
+    {
+     "sem": "2-1",
+     "name": "사회와 문화",
+     "credits": 3,
+     "courseAvg": 75.9,
+     "grade": 1,
+     "score": 89.06
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "독서와 작문",
+     "credits": 4,
+     "courseAvg": 64.9,
+     "grade": 1,
+     "score": 71.56
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "미적분Ⅰ",
+     "credits": 4,
+     "courseAvg": 54.7,
+     "grade": 1,
+     "score": 69.35
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "영어Ⅱ",
+     "credits": 4,
+     "courseAvg": 55.5,
+     "grade": 1,
+     "score": 56.1
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "역학과 에너지",
+     "credits": 3,
+     "courseAvg": 63.6,
+     "grade": 1,
+     "score": 53.96
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "세포와 물질대사",
+     "credits": 3,
+     "courseAvg": 58.8,
+     "grade": 1,
+     "score": 67.23
+    }
+   ],
+   "cumulativeBasis": "1-1 ~ 2-1 학기말",
+   "rank2_2_1": 57,
+   "cumulative": 1.14
+  },
+  "2106": {
+   "sem": {
+    "1-1": 2.79,
+    "1-2": 2.75,
+    "2-1-1차": 2.75,
+    "2-1-2차": 2.7,
+    "2-1": 2.87,
+    "2-2-1차": 2.65
+   },
+   "subjects": [
+    {
+     "sem": "2-1",
+     "name": "문학",
+     "credits": 4,
+     "courseAvg": 79.4,
+     "grade": 3,
+     "score": 72.97
+    },
+    {
+     "sem": "2-1",
+     "name": "대수",
+     "credits": 4,
+     "courseAvg": 70.2,
+     "grade": 3,
+     "score": 66.52
+    },
+    {
+     "sem": "2-1",
+     "name": "영어1",
+     "credits": 4,
+     "courseAvg": 73.3,
+     "grade": 3,
+     "score": 86.34
+    },
+    {
+     "sem": "2-1",
+     "name": "물리학",
+     "credits": 3,
+     "courseAvg": 73.1,
+     "grade": 3,
+     "score": 78.68
+    },
+    {
+     "sem": "2-1",
+     "name": "화학",
+     "credits": 3,
+     "courseAvg": 74.1,
+     "grade": 3,
+     "score": 93.15
+    },
+    {
+     "sem": "2-1",
+     "name": "사회와 문화",
+     "credits": 3,
+     "courseAvg": 75.9,
+     "grade": 2,
+     "score": 69.27
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "독서와 작문",
+     "credits": 4,
+     "courseAvg": 64.9,
+     "grade": 2,
+     "score": 51.17
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "미적분Ⅰ",
+     "credits": 4,
+     "courseAvg": 54.7,
+     "grade": 3,
+     "score": 90.6
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "영어Ⅱ",
+     "credits": 4,
+     "courseAvg": 55.5,
+     "grade": 3,
+     "score": 92.67
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "역학과 에너지",
+     "credits": 3,
+     "courseAvg": 63.6,
+     "grade": 3,
+     "score": 90.67
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "세포와 물질대사",
+     "credits": 3,
+     "courseAvg": 58.8,
+     "grade": 2,
+     "score": 78.12
+    }
+   ],
+   "cumulativeBasis": "1-1 ~ 2-1 학기말",
+   "rank2_2_1": 32,
+   "cumulative": 2.8
+  },
+  "2201": {
+   "sem": {
+    "1-1": 1.11,
+    "1-2": 1.45,
+    "2-1-1차": 1.37,
+    "2-1-2차": 1.14,
+    "2-1": 1.57,
+    "2-2-1차": 1.39
+   },
+   "subjects": [
+    {
+     "sem": "2-1",
+     "name": "문학",
+     "credits": 4,
+     "courseAvg": 79.4,
+     "grade": 1,
+     "score": 93.61
+    },
+    {
+     "sem": "2-1",
+     "name": "대수",
+     "credits": 4,
+     "courseAvg": 70.2,
+     "grade": 1,
+     "score": 72.14
+    },
+    {
+     "sem": "2-1",
+     "name": "영어1",
+     "credits": 4,
+     "courseAvg": 73.3,
+     "grade": 1,
+     "score": 68.12
+    },
+    {
+     "sem": "2-1",
+     "name": "물리학",
+     "credits": 3,
+     "courseAvg": 73.1,
+     "grade": 1,
+     "score": 67.99
+    },
+    {
+     "sem": "2-1",
+     "name": "화학",
+     "credits": 3,
+     "courseAvg": 74.1,
+     "grade": 2,
+     "score": 83.12
+    },
+    {
+     "sem": "2-1",
+     "name": "사회와 문화",
+     "credits": 3,
+     "courseAvg": 75.9,
+     "grade": 2,
+     "score": 91.39
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "독서와 작문",
+     "credits": 4,
+     "courseAvg": 64.9,
+     "grade": 1,
+     "score": 93.35
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "미적분Ⅰ",
+     "credits": 4,
+     "courseAvg": 54.7,
+     "grade": 2,
+     "score": 56.03
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "영어Ⅱ",
+     "credits": 4,
+     "courseAvg": 55.5,
+     "grade": 2,
+     "score": 86.81
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "역학과 에너지",
+     "credits": 3,
+     "courseAvg": 63.6,
+     "grade": 2,
+     "score": 79
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "세포와 물질대사",
+     "credits": 3,
+     "courseAvg": 58.8,
+     "grade": 2,
+     "score": 64.53
+    }
+   ],
+   "cumulativeBasis": "1-1 ~ 2-1 학기말",
+   "rank2_2_1": 51,
+   "cumulative": 1.38
+  },
+  "2202": {
+   "sem": {
+    "1-1": 1.94,
+    "1-2": 2.61,
+    "2-1-1차": 2.44,
+    "2-1-2차": 2.7,
+    "2-1": 2.16,
+    "2-2-1차": 2.51
+   },
+   "subjects": [
+    {
+     "sem": "2-1",
+     "name": "문학",
+     "credits": 4,
+     "courseAvg": 79.4,
+     "grade": 2,
+     "score": 84.89
+    },
+    {
+     "sem": "2-1",
+     "name": "대수",
+     "credits": 4,
+     "courseAvg": 70.2,
+     "grade": 2,
+     "score": 69.68
+    },
+    {
+     "sem": "2-1",
+     "name": "영어1",
+     "credits": 4,
+     "courseAvg": 73.3,
+     "grade": 2,
+     "score": 77.3
+    },
+    {
+     "sem": "2-1",
+     "name": "물리학",
+     "credits": 3,
+     "courseAvg": 73.1,
+     "grade": 1,
+     "score": 82.7
+    },
+    {
+     "sem": "2-1",
+     "name": "화학",
+     "credits": 3,
+     "courseAvg": 74.1,
+     "grade": 3,
+     "score": 93.61
+    },
+    {
+     "sem": "2-1",
+     "name": "사회와 문화",
+     "credits": 3,
+     "courseAvg": 75.9,
+     "grade": 1,
+     "score": 72.24
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "독서와 작문",
+     "credits": 4,
+     "courseAvg": 64.9,
+     "grade": 3,
+     "score": 71.12
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "미적분Ⅰ",
+     "credits": 4,
+     "courseAvg": 54.7,
+     "grade": 2,
+     "score": 64.5
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "영어Ⅱ",
+     "credits": 4,
+     "courseAvg": 55.5,
+     "grade": 1,
+     "score": 68.47
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "역학과 에너지",
+     "credits": 3,
+     "courseAvg": 63.6,
+     "grade": 2,
+     "score": 81.76
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "세포와 물질대사",
+     "credits": 3,
+     "courseAvg": 58.8,
+     "grade": 2,
+     "score": 77.18
+    }
+   ],
+   "cumulativeBasis": "1-1 ~ 2-1 학기말",
+   "rank2_2_1": 104,
+   "cumulative": 2.24
+  },
+  "2203": {
+   "sem": {
+    "1-1": 3.93,
+    "1-2": 3.77,
+    "2-1-1차": 3.97,
+    "2-1-2차": 4.22,
+    "2-1": 4.12,
+    "2-2-1차": 4.18
+   },
+   "subjects": [
+    {
+     "sem": "2-1",
+     "name": "문학",
+     "credits": 4,
+     "courseAvg": 79.4,
+     "grade": 3,
+     "score": 84.67
+    },
+    {
+     "sem": "2-1",
+     "name": "대수",
+     "credits": 4,
+     "courseAvg": 70.2,
+     "grade": 4,
+     "score": 63.52
+    },
+    {
+     "sem": "2-1",
+     "name": "영어1",
+     "credits": 4,
+     "courseAvg": 73.3,
+     "grade": 4,
+     "score": 76.21
+    },
+    {
+     "sem": "2-1",
+     "name": "물리학",
+     "credits": 3,
+     "courseAvg": 73.1,
+     "grade": 4,
+     "score": 87.03
+    },
+    {
+     "sem": "2-1",
+     "name": "화학",
+     "credits": 3,
+     "courseAvg": 74.1,
+     "grade": 4,
+     "score": 66.27
+    },
+    {
+     "sem": "2-1",
+     "name": "사회와 문화",
+     "credits": 3,
+     "courseAvg": 75.9,
+     "grade": 5,
+     "score": 99.93
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "독서와 작문",
+     "credits": 4,
+     "courseAvg": 64.9,
+     "grade": 4,
+     "score": 86.08
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "미적분Ⅰ",
+     "credits": 4,
+     "courseAvg": 54.7,
+     "grade": 3,
+     "score": 94.46
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "영어Ⅱ",
+     "credits": 4,
+     "courseAvg": 55.5,
+     "grade": 3,
+     "score": 67.19
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "역학과 에너지",
+     "credits": 3,
+     "courseAvg": 63.6,
+     "grade": 4,
+     "score": 71.06
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "세포와 물질대사",
+     "credits": 3,
+     "courseAvg": 58.8,
+     "grade": 4,
+     "score": 99.25
+    }
+   ],
+   "cumulativeBasis": "1-1 ~ 2-1 학기말",
+   "rank2_2_1": 2,
+   "cumulative": 3.94
+  },
+  "2204": {
+   "sem": {
+    "1-1": 2,
+    "1-2": 2.1,
+    "2-1-1차": 2.07,
+    "2-1-2차": 2.04,
+    "2-1": 2.41,
+    "2-2-1차": 2.09
+   },
+   "subjects": [
+    {
+     "sem": "2-1",
+     "name": "문학",
+     "credits": 4,
+     "courseAvg": 79.4,
+     "grade": 2,
+     "score": 86.18
+    },
+    {
+     "sem": "2-1",
+     "name": "대수",
+     "credits": 4,
+     "courseAvg": 70.2,
+     "grade": 2,
+     "score": 69.82
+    },
+    {
+     "sem": "2-1",
+     "name": "영어1",
+     "credits": 4,
+     "courseAvg": 73.3,
+     "grade": 3,
+     "score": 90.01
+    },
+    {
+     "sem": "2-1",
+     "name": "물리학",
+     "credits": 3,
+     "courseAvg": 73.1,
+     "grade": 3,
+     "score": 94.51
+    },
+    {
+     "sem": "2-1",
+     "name": "화학",
+     "credits": 3,
+     "courseAvg": 74.1,
+     "grade": 2,
+     "score": 71.11
+    },
+    {
+     "sem": "2-1",
+     "name": "사회와 문화",
+     "credits": 3,
+     "courseAvg": 75.9,
+     "grade": 2,
+     "score": 76.17
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "독서와 작문",
+     "credits": 4,
+     "courseAvg": 64.9,
+     "grade": 3,
+     "score": 70.34
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "미적분Ⅰ",
+     "credits": 4,
+     "courseAvg": 54.7,
+     "grade": 2,
+     "score": 93.95
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "영어Ⅱ",
+     "credits": 4,
+     "courseAvg": 55.5,
+     "grade": 3,
+     "score": 70.4
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "역학과 에너지",
+     "credits": 3,
+     "courseAvg": 63.6,
+     "grade": 2,
+     "score": 98.66
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "세포와 물질대사",
+     "credits": 3,
+     "courseAvg": 58.8,
+     "grade": 3,
+     "score": 96.83
+    }
+   ],
+   "cumulativeBasis": "1-1 ~ 2-1 학기말",
+   "rank2_2_1": 25,
+   "cumulative": 2.17
+  },
+  "2205": {
+   "sem": {
+    "1-1": 1.2,
+    "1-2": 1,
+    "2-1-1차": 1.11,
+    "2-1-2차": 1.16,
+    "2-1": 1.12,
+    "2-2-1차": 1.18
+   },
+   "subjects": [
+    {
+     "sem": "2-1",
+     "name": "문학",
+     "credits": 4,
+     "courseAvg": 79.4,
+     "grade": 1,
+     "score": 76.69
+    },
+    {
+     "sem": "2-1",
+     "name": "대수",
+     "credits": 4,
+     "courseAvg": 70.2,
+     "grade": 2,
+     "score": 92.82
+    },
+    {
+     "sem": "2-1",
+     "name": "영어1",
+     "credits": 4,
+     "courseAvg": 73.3,
+     "grade": 1,
+     "score": 77.72
+    },
+    {
+     "sem": "2-1",
+     "name": "물리학",
+     "credits": 3,
+     "courseAvg": 73.1,
+     "grade": 1,
+     "score": 85.38
+    },
+    {
+     "sem": "2-1",
+     "name": "화학",
+     "credits": 3,
+     "courseAvg": 74.1,
+     "grade": 1,
+     "score": 64.68
+    },
+    {
+     "sem": "2-1",
+     "name": "사회와 문화",
+     "credits": 3,
+     "courseAvg": 75.9,
+     "grade": 1,
+     "score": 61.79
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "독서와 작문",
+     "credits": 4,
+     "courseAvg": 64.9,
+     "grade": 1,
+     "score": 83.21
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "미적분Ⅰ",
+     "credits": 4,
+     "courseAvg": 54.7,
+     "grade": 1,
+     "score": 98.45
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "영어Ⅱ",
+     "credits": 4,
+     "courseAvg": 55.5,
+     "grade": 2,
+     "score": 77.95
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "역학과 에너지",
+     "credits": 3,
+     "courseAvg": 63.6,
+     "grade": 1,
+     "score": 71.05
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "세포와 물질대사",
+     "credits": 3,
+     "courseAvg": 58.8,
+     "grade": 2,
+     "score": 64.18
+    }
+   ],
+   "cumulativeBasis": "1-1 ~ 2-1 학기말",
+   "rank2_2_1": 2,
+   "cumulative": 1.11
+  },
+  "2206": {
+   "sem": {
+    "1-1": 3.2,
+    "1-2": 3.38,
+    "2-1-1차": 3.18,
+    "2-1-2차": 2.74,
+    "2-1": 2.93,
+    "2-2-1차": 2.98
+   },
+   "subjects": [
+    {
+     "sem": "2-1",
+     "name": "문학",
+     "credits": 4,
+     "courseAvg": 79.4,
+     "grade": 2,
+     "score": 76.21
+    },
+    {
+     "sem": "2-1",
+     "name": "대수",
+     "credits": 4,
+     "courseAvg": 70.2,
+     "grade": 4,
+     "score": 85.7
+    },
+    {
+     "sem": "2-1",
+     "name": "영어1",
+     "credits": 4,
+     "courseAvg": 73.3,
+     "grade": 3,
+     "score": 92.52
+    },
+    {
+     "sem": "2-1",
+     "name": "물리학",
+     "credits": 3,
+     "courseAvg": 73.1,
+     "grade": 4,
+     "score": 81.51
+    },
+    {
+     "sem": "2-1",
+     "name": "화학",
+     "credits": 3,
+     "courseAvg": 74.1,
+     "grade": 2,
+     "score": 73.74
+    },
+    {
+     "sem": "2-1",
+     "name": "사회와 문화",
+     "credits": 3,
+     "courseAvg": 75.9,
+     "grade": 4,
+     "score": 86.65
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "독서와 작문",
+     "credits": 4,
+     "courseAvg": 64.9,
+     "grade": 3,
+     "score": 91.56
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "미적분Ⅰ",
+     "credits": 4,
+     "courseAvg": 54.7,
+     "grade": 3,
+     "score": 88.42
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "영어Ⅱ",
+     "credits": 4,
+     "courseAvg": 55.5,
+     "grade": 3,
+     "score": 76.84
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "역학과 에너지",
+     "credits": 3,
+     "courseAvg": 63.6,
+     "grade": 2,
+     "score": 78
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "세포와 물질대사",
+     "credits": 3,
+     "courseAvg": 58.8,
+     "grade": 2,
+     "score": 75.73
+    }
+   ],
+   "cumulativeBasis": "1-1 ~ 2-1 학기말",
+   "rank2_2_1": 31,
+   "cumulative": 3.17
+  },
+  "2301": {
+   "sem": {
+    "1-1": 4.02,
+    "1-2": 3.88,
+    "2-1-1차": 3.93,
+    "2-1-2차": 3.49,
+    "2-1": 3.72,
+    "2-2-1차": 3.81
+   },
+   "subjects": [
+    {
+     "sem": "2-1",
+     "name": "문학",
+     "credits": 4,
+     "courseAvg": 79.4,
+     "grade": 4,
+     "score": 83.73
+    },
+    {
+     "sem": "2-1",
+     "name": "대수",
+     "credits": 4,
+     "courseAvg": 70.2,
+     "grade": 4,
+     "score": 80.15
+    },
+    {
+     "sem": "2-1",
+     "name": "영어1",
+     "credits": 4,
+     "courseAvg": 73.3,
+     "grade": 4,
+     "score": 73.61
+    },
+    {
+     "sem": "2-1",
+     "name": "물리학",
+     "credits": 3,
+     "courseAvg": 73.1,
+     "grade": 5,
+     "score": 60.57
+    },
+    {
+     "sem": "2-1",
+     "name": "화학",
+     "credits": 3,
+     "courseAvg": 74.1,
+     "grade": 3,
+     "score": 86.72
+    },
+    {
+     "sem": "2-1",
+     "name": "사회와 문화",
+     "credits": 3,
+     "courseAvg": 75.9,
+     "grade": 5,
+     "score": 68.12
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "독서와 작문",
+     "credits": 4,
+     "courseAvg": 64.9,
+     "grade": 3,
+     "score": 60.79
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "미적분Ⅰ",
+     "credits": 4,
+     "courseAvg": 54.7,
+     "grade": 3,
+     "score": 72.29
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "영어Ⅱ",
+     "credits": 4,
+     "courseAvg": 55.5,
+     "grade": 4,
+     "score": 80.79
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "역학과 에너지",
+     "credits": 3,
+     "courseAvg": 63.6,
+     "grade": 4,
+     "score": 92.45
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "세포와 물질대사",
+     "credits": 3,
+     "courseAvg": 58.8,
+     "grade": 3,
+     "score": 91.78
+    }
+   ],
+   "cumulativeBasis": "1-1 ~ 2-1 학기말",
+   "rank2_2_1": 58,
+   "cumulative": 3.87
+  },
+  "2302": {
+   "sem": {
+    "1-1": 2.54,
+    "1-2": 2.67,
+    "2-1-1차": 2.84,
+    "2-1-2차": 3.02,
+    "2-1": 2.63,
+    "2-2-1차": 2.44
+   },
+   "subjects": [
+    {
+     "sem": "2-1",
+     "name": "문학",
+     "credits": 4,
+     "courseAvg": 79.4,
+     "grade": 2,
+     "score": 61.97
+    },
+    {
+     "sem": "2-1",
+     "name": "대수",
+     "credits": 4,
+     "courseAvg": 70.2,
+     "grade": 4,
+     "score": 89.28
+    },
+    {
+     "sem": "2-1",
+     "name": "영어1",
+     "credits": 4,
+     "courseAvg": 73.3,
+     "grade": 3,
+     "score": 93.35
+    },
+    {
+     "sem": "2-1",
+     "name": "물리학",
+     "credits": 3,
+     "courseAvg": 73.1,
+     "grade": 2,
+     "score": 84.41
+    },
+    {
+     "sem": "2-1",
+     "name": "화학",
+     "credits": 3,
+     "courseAvg": 74.1,
+     "grade": 3,
+     "score": 65.3
+    },
+    {
+     "sem": "2-1",
+     "name": "사회와 문화",
+     "credits": 3,
+     "courseAvg": 75.9,
+     "grade": 3,
+     "score": 74.51
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "독서와 작문",
+     "credits": 4,
+     "courseAvg": 64.9,
+     "grade": 3,
+     "score": 83.08
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "미적분Ⅰ",
+     "credits": 4,
+     "courseAvg": 54.7,
+     "grade": 4,
+     "score": 51.93
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "영어Ⅱ",
+     "credits": 4,
+     "courseAvg": 55.5,
+     "grade": 2,
+     "score": 92.98
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "역학과 에너지",
+     "credits": 3,
+     "courseAvg": 63.6,
+     "grade": 3,
+     "score": 80.96
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "세포와 물질대사",
+     "credits": 3,
+     "courseAvg": 58.8,
+     "grade": 2,
+     "score": 75.06
+    }
+   ],
+   "cumulativeBasis": "1-1 ~ 2-1 학기말",
+   "rank2_2_1": 19,
+   "cumulative": 2.61
+  },
+  "2303": {
+   "sem": {
+    "1-1": 2.9,
+    "1-2": 3.36,
+    "2-1-1차": 3.47,
+    "2-1-2차": 2.82,
+    "2-1": 3.41,
+    "2-2-1차": 3.14
+   },
+   "subjects": [
+    {
+     "sem": "2-1",
+     "name": "문학",
+     "credits": 4,
+     "courseAvg": 79.4,
+     "grade": 2,
+     "score": 69.04
+    },
+    {
+     "sem": "2-1",
+     "name": "대수",
+     "credits": 4,
+     "courseAvg": 70.2,
+     "grade": 3,
+     "score": 99.42
+    },
+    {
+     "sem": "2-1",
+     "name": "영어1",
+     "credits": 4,
+     "courseAvg": 73.3,
+     "grade": 3,
+     "score": 85.2
+    },
+    {
+     "sem": "2-1",
+     "name": "물리학",
+     "credits": 3,
+     "courseAvg": 73.1,
+     "grade": 2,
+     "score": 76.79
+    },
+    {
+     "sem": "2-1",
+     "name": "화학",
+     "credits": 3,
+     "courseAvg": 74.1,
+     "grade": 3,
+     "score": 98.26
+    },
+    {
+     "sem": "2-1",
+     "name": "사회와 문화",
+     "credits": 3,
+     "courseAvg": 75.9,
+     "grade": 2,
+     "score": 69.4
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "독서와 작문",
+     "credits": 4,
+     "courseAvg": 64.9,
+     "grade": 4,
+     "score": 64.04
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "미적분Ⅰ",
+     "credits": 4,
+     "courseAvg": 54.7,
+     "grade": 4,
+     "score": 57.96
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "영어Ⅱ",
+     "credits": 4,
+     "courseAvg": 55.5,
+     "grade": 3,
+     "score": 91.83
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "역학과 에너지",
+     "credits": 3,
+     "courseAvg": 63.6,
+     "grade": 3,
+     "score": 99.27
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "세포와 물질대사",
+     "credits": 3,
+     "courseAvg": 58.8,
+     "grade": 3,
+     "score": 52.08
+    }
+   ],
+   "cumulativeBasis": "1-1 ~ 2-1 학기말",
+   "rank2_2_1": 21,
+   "cumulative": 3.22
+  },
+  "2304": {
+   "sem": {
+    "1-1": 3.39,
+    "1-2": 2.78,
+    "2-1-1차": 3.13,
+    "2-1-2차": 3.03,
+    "2-1": 3.46,
+    "2-2-1차": 2.83
+   },
+   "subjects": [
+    {
+     "sem": "2-1",
+     "name": "문학",
+     "credits": 4,
+     "courseAvg": 79.4,
+     "grade": 3,
+     "score": 81.07
+    },
+    {
+     "sem": "2-1",
+     "name": "대수",
+     "credits": 4,
+     "courseAvg": 70.2,
+     "grade": 3,
+     "score": 61.38
+    },
+    {
+     "sem": "2-1",
+     "name": "영어1",
+     "credits": 4,
+     "courseAvg": 73.3,
+     "grade": 3,
+     "score": 62.67
+    },
+    {
+     "sem": "2-1",
+     "name": "물리학",
+     "credits": 3,
+     "courseAvg": 73.1,
+     "grade": 3,
+     "score": 64
+    },
+    {
+     "sem": "2-1",
+     "name": "화학",
+     "credits": 3,
+     "courseAvg": 74.1,
+     "grade": 2,
+     "score": 67.35
+    },
+    {
+     "sem": "2-1",
+     "name": "사회와 문화",
+     "credits": 3,
+     "courseAvg": 75.9,
+     "grade": 3,
+     "score": 87.98
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "독서와 작문",
+     "credits": 4,
+     "courseAvg": 64.9,
+     "grade": 4,
+     "score": 60.28
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "미적분Ⅰ",
+     "credits": 4,
+     "courseAvg": 54.7,
+     "grade": 2,
+     "score": 69.65
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "영어Ⅱ",
+     "credits": 4,
+     "courseAvg": 55.5,
+     "grade": 2,
+     "score": 94.87
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "역학과 에너지",
+     "credits": 3,
+     "courseAvg": 63.6,
+     "grade": 4,
+     "score": 77.19
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "세포와 물질대사",
+     "credits": 3,
+     "courseAvg": 58.8,
+     "grade": 4,
+     "score": 98.78
+    }
+   ],
+   "cumulativeBasis": "1-1 ~ 2-1 학기말",
+   "rank2_2_1": 82,
+   "cumulative": 3.21
+  },
+  "2305": {
+   "sem": {
+    "1-1": 3.36,
+    "1-2": 3.45,
+    "2-1-1차": 3.9,
+    "2-1-2차": 3.47,
+    "2-1": 3.73,
+    "2-2-1차": 3.6
+   },
+   "subjects": [
+    {
+     "sem": "2-1",
+     "name": "문학",
+     "credits": 4,
+     "courseAvg": 79.4,
+     "grade": 4,
+     "score": 72.76
+    },
+    {
+     "sem": "2-1",
+     "name": "대수",
+     "credits": 4,
+     "courseAvg": 70.2,
+     "grade": 3,
+     "score": 76.02
+    },
+    {
+     "sem": "2-1",
+     "name": "영어1",
+     "credits": 4,
+     "courseAvg": 73.3,
+     "grade": 4,
+     "score": 90.17
+    },
+    {
+     "sem": "2-1",
+     "name": "물리학",
+     "credits": 3,
+     "courseAvg": 73.1,
+     "grade": 3,
+     "score": 92.83
+    },
+    {
+     "sem": "2-1",
+     "name": "화학",
+     "credits": 3,
+     "courseAvg": 74.1,
+     "grade": 3,
+     "score": 96.29
+    },
+    {
+     "sem": "2-1",
+     "name": "사회와 문화",
+     "credits": 3,
+     "courseAvg": 75.9,
+     "grade": 3,
+     "score": 83.78
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "독서와 작문",
+     "credits": 4,
+     "courseAvg": 64.9,
+     "grade": 4,
+     "score": 73.22
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "미적분Ⅰ",
+     "credits": 4,
+     "courseAvg": 54.7,
+     "grade": 4,
+     "score": 50.16
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "영어Ⅱ",
+     "credits": 4,
+     "courseAvg": 55.5,
+     "grade": 4,
+     "score": 95.47
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "역학과 에너지",
+     "credits": 3,
+     "courseAvg": 63.6,
+     "grade": 4,
+     "score": 86.06
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "세포와 물질대사",
+     "credits": 3,
+     "courseAvg": 58.8,
+     "grade": 4,
+     "score": 52.38
+    }
+   ],
+   "cumulativeBasis": "1-1 ~ 2-1 학기말",
+   "rank2_2_1": 75,
+   "cumulative": 3.51
+  },
+  "2306": {
+   "sem": {
+    "1-1": 1.89,
+    "1-2": 2.2,
+    "2-1-1차": 2.35,
+    "2-1-2차": 2.04,
+    "2-1": 2.03,
+    "2-2-1차": 2.19
+   },
+   "subjects": [
+    {
+     "sem": "2-1",
+     "name": "문학",
+     "credits": 4,
+     "courseAvg": 79.4,
+     "grade": 2,
+     "score": 75.04
+    },
+    {
+     "sem": "2-1",
+     "name": "대수",
+     "credits": 4,
+     "courseAvg": 70.2,
+     "grade": 3,
+     "score": 87.45
+    },
+    {
+     "sem": "2-1",
+     "name": "영어1",
+     "credits": 4,
+     "courseAvg": 73.3,
+     "grade": 3,
+     "score": 68.91
+    },
+    {
+     "sem": "2-1",
+     "name": "물리학",
+     "credits": 3,
+     "courseAvg": 73.1,
+     "grade": 2,
+     "score": 92.85
+    },
+    {
+     "sem": "2-1",
+     "name": "화학",
+     "credits": 3,
+     "courseAvg": 74.1,
+     "grade": 1,
+     "score": 87.9
+    },
+    {
+     "sem": "2-1",
+     "name": "사회와 문화",
+     "credits": 3,
+     "courseAvg": 75.9,
+     "grade": 3,
+     "score": 86.7
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "독서와 작문",
+     "credits": 4,
+     "courseAvg": 64.9,
+     "grade": 1,
+     "score": 56.4
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "미적분Ⅰ",
+     "credits": 4,
+     "courseAvg": 54.7,
+     "grade": 2,
+     "score": 79.72
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "영어Ⅱ",
+     "credits": 4,
+     "courseAvg": 55.5,
+     "grade": 1,
+     "score": 56.73
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "역학과 에너지",
+     "credits": 3,
+     "courseAvg": 63.6,
+     "grade": 3,
+     "score": 76.55
+    },
+    {
+     "sem": "2-2-1차",
+     "provisional": true,
+     "name": "세포와 물질대사",
+     "credits": 3,
+     "courseAvg": 58.8,
+     "grade": 1,
+     "score": 79.72
+    }
+   ],
+   "cumulativeBasis": "1-1 ~ 2-1 학기말",
+   "rank2_2_1": 22,
+   "cumulative": 2.04
+  }
+ }
+}

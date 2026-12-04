@@ -1,0 +1,1718 @@
+{
+ "meta": {
+  "generatedAt": "2026-12-03T00:31:05.133Z",
+  "note": "데모용 가짜 입결"
+ },
+ "rows": [
+  {
+   "univ": "예시대학교",
+   "region": "서울",
+   "year": 2024,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "컴퓨터공학과",
+   "quota": 22,
+   "applicants": 154,
+   "compRate": 7,
+   "cut50": 2.49,
+   "cut70": 3.71,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "예시대학교",
+   "region": "서울",
+   "year": 2024,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "컴퓨터공학과",
+   "quota": 19,
+   "applicants": 190,
+   "compRate": 10,
+   "cut50": 2.21,
+   "cut70": 3.62,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "예시대학교",
+   "region": "서울",
+   "year": 2025,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "컴퓨터공학과",
+   "quota": 15,
+   "applicants": 150,
+   "compRate": 10,
+   "cut50": 2.8,
+   "cut70": 3.25,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "예시대학교",
+   "region": "서울",
+   "year": 2025,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "컴퓨터공학과",
+   "quota": 16,
+   "applicants": 160,
+   "compRate": 10,
+   "cut50": 3.3,
+   "cut70": 3.92,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "예시대학교",
+   "region": "서울",
+   "year": 2026,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "컴퓨터공학과",
+   "quota": 9,
+   "applicants": 189,
+   "compRate": 21,
+   "cut50": 3.41,
+   "cut70": 3.73,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "예시대학교",
+   "region": "서울",
+   "year": 2026,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "컴퓨터공학과",
+   "quota": 8,
+   "applicants": 72,
+   "compRate": 9,
+   "cut50": 1.76,
+   "cut70": 2.7,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "예시대학교",
+   "region": "서울",
+   "year": 2024,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "생명과학과",
+   "quota": 18,
+   "applicants": 414,
+   "compRate": 23,
+   "cut50": 1.55,
+   "cut70": 3.72,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "예시대학교",
+   "region": "서울",
+   "year": 2024,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "생명과학과",
+   "quota": 14,
+   "applicants": 84,
+   "compRate": 6,
+   "cut50": 1.58,
+   "cut70": 2.86,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "예시대학교",
+   "region": "서울",
+   "year": 2025,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "생명과학과",
+   "quota": 16,
+   "applicants": 80,
+   "compRate": 5,
+   "cut50": 2.29,
+   "cut70": 2.85,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "예시대학교",
+   "region": "서울",
+   "year": 2025,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "생명과학과",
+   "quota": 11,
+   "applicants": 143,
+   "compRate": 13,
+   "cut50": 2.91,
+   "cut70": 2.46,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "예시대학교",
+   "region": "서울",
+   "year": 2026,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "생명과학과",
+   "quota": 5,
+   "applicants": 120,
+   "compRate": 24,
+   "cut50": 3.09,
+   "cut70": 3.42,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "예시대학교",
+   "region": "서울",
+   "year": 2026,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "생명과학과",
+   "quota": 23,
+   "applicants": 276,
+   "compRate": 12,
+   "cut50": 1.9,
+   "cut70": 2.72,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "예시대학교",
+   "region": "서울",
+   "year": 2024,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "경영학과",
+   "quota": 5,
+   "applicants": 95,
+   "compRate": 19,
+   "cut50": 3.5,
+   "cut70": 3.99,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "예시대학교",
+   "region": "서울",
+   "year": 2024,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "경영학과",
+   "quota": 8,
+   "applicants": 104,
+   "compRate": 13,
+   "cut50": 2.65,
+   "cut70": 2.79,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "예시대학교",
+   "region": "서울",
+   "year": 2025,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "경영학과",
+   "quota": 9,
+   "applicants": 180,
+   "compRate": 20,
+   "cut50": 3.02,
+   "cut70": 2.82,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "예시대학교",
+   "region": "서울",
+   "year": 2025,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "경영학과",
+   "quota": 5,
+   "applicants": 80,
+   "compRate": 16,
+   "cut50": 1.97,
+   "cut70": 2.51,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "예시대학교",
+   "region": "서울",
+   "year": 2026,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "경영학과",
+   "quota": 23,
+   "applicants": 368,
+   "compRate": 16,
+   "cut50": 3.27,
+   "cut70": 2.05,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "예시대학교",
+   "region": "서울",
+   "year": 2026,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "경영학과",
+   "quota": 19,
+   "applicants": 342,
+   "compRate": 18,
+   "cut50": 2.95,
+   "cut70": 2,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "예시대학교",
+   "region": "서울",
+   "year": 2024,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "화학과",
+   "quota": 11,
+   "applicants": 220,
+   "compRate": 20,
+   "cut50": 2.47,
+   "cut70": 3.82,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "예시대학교",
+   "region": "서울",
+   "year": 2024,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "화학과",
+   "quota": 7,
+   "applicants": 77,
+   "compRate": 11,
+   "cut50": 1.54,
+   "cut70": 2.42,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "예시대학교",
+   "region": "서울",
+   "year": 2025,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "화학과",
+   "quota": 17,
+   "applicants": 357,
+   "compRate": 21,
+   "cut50": 1.69,
+   "cut70": 3.78,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "예시대학교",
+   "region": "서울",
+   "year": 2025,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "화학과",
+   "quota": 14,
+   "applicants": 154,
+   "compRate": 11,
+   "cut50": 2.45,
+   "cut70": 2.59,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "예시대학교",
+   "region": "서울",
+   "year": 2026,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "화학과",
+   "quota": 20,
+   "applicants": 200,
+   "compRate": 10,
+   "cut50": 2.19,
+   "cut70": 2.81,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "예시대학교",
+   "region": "서울",
+   "year": 2026,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "화학과",
+   "quota": 8,
+   "applicants": 64,
+   "compRate": 8,
+   "cut50": 2.05,
+   "cut70": 3.93,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "예시대학교",
+   "region": "서울",
+   "year": 2024,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "간호학과",
+   "quota": 24,
+   "applicants": 168,
+   "compRate": 7,
+   "cut50": 2.74,
+   "cut70": 3.12,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "예시대학교",
+   "region": "서울",
+   "year": 2024,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "간호학과",
+   "quota": 17,
+   "applicants": 289,
+   "compRate": 17,
+   "cut50": 1.66,
+   "cut70": 3.85,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "예시대학교",
+   "region": "서울",
+   "year": 2025,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "간호학과",
+   "quota": 20,
+   "applicants": 200,
+   "compRate": 10,
+   "cut50": 3.09,
+   "cut70": 3.9,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "예시대학교",
+   "region": "서울",
+   "year": 2025,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "간호학과",
+   "quota": 7,
+   "applicants": 133,
+   "compRate": 19,
+   "cut50": 3.14,
+   "cut70": 2.84,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "예시대학교",
+   "region": "서울",
+   "year": 2026,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "간호학과",
+   "quota": 11,
+   "applicants": 220,
+   "compRate": 20,
+   "cut50": 3.39,
+   "cut70": 3.69,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "예시대학교",
+   "region": "서울",
+   "year": 2026,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "간호학과",
+   "quota": 22,
+   "applicants": 484,
+   "compRate": 22,
+   "cut50": 2.15,
+   "cut70": 2.83,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "샘플대학교",
+   "region": "서울",
+   "year": 2024,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "컴퓨터공학과",
+   "quota": 7,
+   "applicants": 91,
+   "compRate": 13,
+   "cut50": 1.65,
+   "cut70": 2.02,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "샘플대학교",
+   "region": "서울",
+   "year": 2024,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "컴퓨터공학과",
+   "quota": 24,
+   "applicants": 504,
+   "compRate": 21,
+   "cut50": 3.24,
+   "cut70": 3.85,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "샘플대학교",
+   "region": "서울",
+   "year": 2025,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "컴퓨터공학과",
+   "quota": 11,
+   "applicants": 198,
+   "compRate": 18,
+   "cut50": 2.69,
+   "cut70": 3.62,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "샘플대학교",
+   "region": "서울",
+   "year": 2025,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "컴퓨터공학과",
+   "quota": 9,
+   "applicants": 63,
+   "compRate": 7,
+   "cut50": 3.45,
+   "cut70": 3.97,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "샘플대학교",
+   "region": "서울",
+   "year": 2026,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "컴퓨터공학과",
+   "quota": 21,
+   "applicants": 168,
+   "compRate": 8,
+   "cut50": 3.43,
+   "cut70": 2.88,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "샘플대학교",
+   "region": "서울",
+   "year": 2026,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "컴퓨터공학과",
+   "quota": 14,
+   "applicants": 238,
+   "compRate": 17,
+   "cut50": 2.03,
+   "cut70": 3.95,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "샘플대학교",
+   "region": "서울",
+   "year": 2024,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "생명과학과",
+   "quota": 9,
+   "applicants": 45,
+   "compRate": 5,
+   "cut50": 1.63,
+   "cut70": 2.78,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "샘플대학교",
+   "region": "서울",
+   "year": 2024,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "생명과학과",
+   "quota": 18,
+   "applicants": 198,
+   "compRate": 11,
+   "cut50": 2.9,
+   "cut70": 3.42,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "샘플대학교",
+   "region": "서울",
+   "year": 2025,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "생명과학과",
+   "quota": 6,
+   "applicants": 120,
+   "compRate": 20,
+   "cut50": 1.9,
+   "cut70": 2.36,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "샘플대학교",
+   "region": "서울",
+   "year": 2025,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "생명과학과",
+   "quota": 21,
+   "applicants": 273,
+   "compRate": 13,
+   "cut50": 1.82,
+   "cut70": 2.05,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "샘플대학교",
+   "region": "서울",
+   "year": 2026,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "생명과학과",
+   "quota": 9,
+   "applicants": 81,
+   "compRate": 9,
+   "cut50": 2.27,
+   "cut70": 3.36,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "샘플대학교",
+   "region": "서울",
+   "year": 2026,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "생명과학과",
+   "quota": 19,
+   "applicants": 323,
+   "compRate": 17,
+   "cut50": 2.03,
+   "cut70": 2.54,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "샘플대학교",
+   "region": "서울",
+   "year": 2024,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "경영학과",
+   "quota": 9,
+   "applicants": 162,
+   "compRate": 18,
+   "cut50": 1.69,
+   "cut70": 2.23,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "샘플대학교",
+   "region": "서울",
+   "year": 2024,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "경영학과",
+   "quota": 5,
+   "applicants": 80,
+   "compRate": 16,
+   "cut50": 2.69,
+   "cut70": 2.35,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "샘플대학교",
+   "region": "서울",
+   "year": 2025,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "경영학과",
+   "quota": 17,
+   "applicants": 221,
+   "compRate": 13,
+   "cut50": 1.88,
+   "cut70": 2.23,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "샘플대학교",
+   "region": "서울",
+   "year": 2025,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "경영학과",
+   "quota": 8,
+   "applicants": 160,
+   "compRate": 20,
+   "cut50": 2.56,
+   "cut70": 3.86,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "샘플대학교",
+   "region": "서울",
+   "year": 2026,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "경영학과",
+   "quota": 19,
+   "applicants": 361,
+   "compRate": 19,
+   "cut50": 1.83,
+   "cut70": 2.42,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "샘플대학교",
+   "region": "서울",
+   "year": 2026,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "경영학과",
+   "quota": 9,
+   "applicants": 81,
+   "compRate": 9,
+   "cut50": 2.29,
+   "cut70": 3.66,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "샘플대학교",
+   "region": "서울",
+   "year": 2024,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "화학과",
+   "quota": 9,
+   "applicants": 117,
+   "compRate": 13,
+   "cut50": 2.9,
+   "cut70": 3.11,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "샘플대학교",
+   "region": "서울",
+   "year": 2024,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "화학과",
+   "quota": 6,
+   "applicants": 126,
+   "compRate": 21,
+   "cut50": 2.1,
+   "cut70": 2.55,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "샘플대학교",
+   "region": "서울",
+   "year": 2025,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "화학과",
+   "quota": 11,
+   "applicants": 99,
+   "compRate": 9,
+   "cut50": 2.68,
+   "cut70": 3.33,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "샘플대학교",
+   "region": "서울",
+   "year": 2025,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "화학과",
+   "quota": 20,
+   "applicants": 400,
+   "compRate": 20,
+   "cut50": 1.57,
+   "cut70": 2.22,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "샘플대학교",
+   "region": "서울",
+   "year": 2026,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "화학과",
+   "quota": 8,
+   "applicants": 72,
+   "compRate": 9,
+   "cut50": 3.31,
+   "cut70": 3.5,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "샘플대학교",
+   "region": "서울",
+   "year": 2026,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "화학과",
+   "quota": 7,
+   "applicants": 154,
+   "compRate": 22,
+   "cut50": 3.42,
+   "cut70": 3.92,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "샘플대학교",
+   "region": "서울",
+   "year": 2024,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "간호학과",
+   "quota": 21,
+   "applicants": 378,
+   "compRate": 18,
+   "cut50": 2.86,
+   "cut70": 3.28,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "샘플대학교",
+   "region": "서울",
+   "year": 2024,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "간호학과",
+   "quota": 21,
+   "applicants": 294,
+   "compRate": 14,
+   "cut50": 3.21,
+   "cut70": 2.31,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "샘플대학교",
+   "region": "서울",
+   "year": 2025,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "간호학과",
+   "quota": 10,
+   "applicants": 100,
+   "compRate": 10,
+   "cut50": 2.19,
+   "cut70": 3.03,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "샘플대학교",
+   "region": "서울",
+   "year": 2025,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "간호학과",
+   "quota": 10,
+   "applicants": 60,
+   "compRate": 6,
+   "cut50": 2.08,
+   "cut70": 2.37,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "샘플대학교",
+   "region": "서울",
+   "year": 2026,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "간호학과",
+   "quota": 19,
+   "applicants": 133,
+   "compRate": 7,
+   "cut50": 2.46,
+   "cut70": 3.73,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "샘플대학교",
+   "region": "서울",
+   "year": 2026,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "간호학과",
+   "quota": 9,
+   "applicants": 72,
+   "compRate": 8,
+   "cut50": 3.41,
+   "cut70": 3.8,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "테스트대학교",
+   "region": "서울",
+   "year": 2024,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "컴퓨터공학과",
+   "quota": 24,
+   "applicants": 264,
+   "compRate": 11,
+   "cut50": 1.83,
+   "cut70": 2.96,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "테스트대학교",
+   "region": "서울",
+   "year": 2024,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "컴퓨터공학과",
+   "quota": 7,
+   "applicants": 70,
+   "compRate": 10,
+   "cut50": 2.81,
+   "cut70": 2.98,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "테스트대학교",
+   "region": "서울",
+   "year": 2025,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "컴퓨터공학과",
+   "quota": 9,
+   "applicants": 90,
+   "compRate": 10,
+   "cut50": 2.19,
+   "cut70": 3.09,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "테스트대학교",
+   "region": "서울",
+   "year": 2025,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "컴퓨터공학과",
+   "quota": 21,
+   "applicants": 273,
+   "compRate": 13,
+   "cut50": 1.53,
+   "cut70": 3.54,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "테스트대학교",
+   "region": "서울",
+   "year": 2026,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "컴퓨터공학과",
+   "quota": 6,
+   "applicants": 102,
+   "compRate": 17,
+   "cut50": 2.06,
+   "cut70": 2.02,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "테스트대학교",
+   "region": "서울",
+   "year": 2026,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "컴퓨터공학과",
+   "quota": 21,
+   "applicants": 399,
+   "compRate": 19,
+   "cut50": 1.96,
+   "cut70": 3.38,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "테스트대학교",
+   "region": "서울",
+   "year": 2024,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "생명과학과",
+   "quota": 13,
+   "applicants": 104,
+   "compRate": 8,
+   "cut50": 3.3,
+   "cut70": 3.63,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "테스트대학교",
+   "region": "서울",
+   "year": 2024,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "생명과학과",
+   "quota": 10,
+   "applicants": 190,
+   "compRate": 19,
+   "cut50": 2.49,
+   "cut70": 3.09,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "테스트대학교",
+   "region": "서울",
+   "year": 2025,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "생명과학과",
+   "quota": 19,
+   "applicants": 380,
+   "compRate": 20,
+   "cut50": 1.63,
+   "cut70": 3.4,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "테스트대학교",
+   "region": "서울",
+   "year": 2025,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "생명과학과",
+   "quota": 24,
+   "applicants": 504,
+   "compRate": 21,
+   "cut50": 1.85,
+   "cut70": 3.92,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "테스트대학교",
+   "region": "서울",
+   "year": 2026,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "생명과학과",
+   "quota": 18,
+   "applicants": 414,
+   "compRate": 23,
+   "cut50": 2.11,
+   "cut70": 2.63,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "테스트대학교",
+   "region": "서울",
+   "year": 2026,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "생명과학과",
+   "quota": 24,
+   "applicants": 264,
+   "compRate": 11,
+   "cut50": 2.78,
+   "cut70": 3.98,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "테스트대학교",
+   "region": "서울",
+   "year": 2024,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "경영학과",
+   "quota": 21,
+   "applicants": 357,
+   "compRate": 17,
+   "cut50": 1.69,
+   "cut70": 2.44,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "테스트대학교",
+   "region": "서울",
+   "year": 2024,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "경영학과",
+   "quota": 23,
+   "applicants": 276,
+   "compRate": 12,
+   "cut50": 1.5,
+   "cut70": 2.98,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "테스트대학교",
+   "region": "서울",
+   "year": 2025,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "경영학과",
+   "quota": 9,
+   "applicants": 171,
+   "compRate": 19,
+   "cut50": 2.05,
+   "cut70": 2.09,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "테스트대학교",
+   "region": "서울",
+   "year": 2025,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "경영학과",
+   "quota": 15,
+   "applicants": 225,
+   "compRate": 15,
+   "cut50": 2.07,
+   "cut70": 2.08,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "테스트대학교",
+   "region": "서울",
+   "year": 2026,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "경영학과",
+   "quota": 13,
+   "applicants": 273,
+   "compRate": 21,
+   "cut50": 3.12,
+   "cut70": 3.63,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "테스트대학교",
+   "region": "서울",
+   "year": 2026,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "경영학과",
+   "quota": 12,
+   "applicants": 132,
+   "compRate": 11,
+   "cut50": 3.15,
+   "cut70": 2.71,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "테스트대학교",
+   "region": "서울",
+   "year": 2024,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "화학과",
+   "quota": 6,
+   "applicants": 54,
+   "compRate": 9,
+   "cut50": 2.76,
+   "cut70": 3.26,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "테스트대학교",
+   "region": "서울",
+   "year": 2024,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "화학과",
+   "quota": 20,
+   "applicants": 240,
+   "compRate": 12,
+   "cut50": 2.7,
+   "cut70": 2.36,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "테스트대학교",
+   "region": "서울",
+   "year": 2025,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "화학과",
+   "quota": 10,
+   "applicants": 210,
+   "compRate": 21,
+   "cut50": 2.69,
+   "cut70": 2.88,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "테스트대학교",
+   "region": "서울",
+   "year": 2025,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "화학과",
+   "quota": 12,
+   "applicants": 288,
+   "compRate": 24,
+   "cut50": 2.23,
+   "cut70": 2.37,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "테스트대학교",
+   "region": "서울",
+   "year": 2026,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "화학과",
+   "quota": 15,
+   "applicants": 360,
+   "compRate": 24,
+   "cut50": 3.28,
+   "cut70": 3,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "테스트대학교",
+   "region": "서울",
+   "year": 2026,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "화학과",
+   "quota": 21,
+   "applicants": 189,
+   "compRate": 9,
+   "cut50": 2.73,
+   "cut70": 3.66,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "테스트대학교",
+   "region": "서울",
+   "year": 2024,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "간호학과",
+   "quota": 12,
+   "applicants": 96,
+   "compRate": 8,
+   "cut50": 2.91,
+   "cut70": 3.96,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "테스트대학교",
+   "region": "서울",
+   "year": 2024,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "간호학과",
+   "quota": 12,
+   "applicants": 144,
+   "compRate": 12,
+   "cut50": 3.34,
+   "cut70": 3.59,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "테스트대학교",
+   "region": "서울",
+   "year": 2025,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "간호학과",
+   "quota": 8,
+   "applicants": 88,
+   "compRate": 11,
+   "cut50": 2.44,
+   "cut70": 3.68,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "테스트대학교",
+   "region": "서울",
+   "year": 2025,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "간호학과",
+   "quota": 17,
+   "applicants": 357,
+   "compRate": 21,
+   "cut50": 2.79,
+   "cut70": 3.3,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "테스트대학교",
+   "region": "서울",
+   "year": 2026,
+   "round": "수시",
+   "category": "교과",
+   "track": "교과전형(예시)",
+   "dept": "간호학과",
+   "quota": 17,
+   "applicants": 187,
+   "compRate": 11,
+   "cut50": 2.81,
+   "cut70": 2.34,
+   "cutLast": null,
+   "minReq": "3개 영역 등급 합 7",
+   "source": {
+    "file": "데모"
+   }
+  },
+  {
+   "univ": "테스트대학교",
+   "region": "서울",
+   "year": 2026,
+   "round": "수시",
+   "category": "종합",
+   "track": "종합전형(예시)",
+   "dept": "간호학과",
+   "quota": 9,
+   "applicants": 162,
+   "compRate": 18,
+   "cut50": 1.8,
+   "cut70": 3.47,
+   "cutLast": null,
+   "minReq": null,
+   "source": {
+    "file": "데모"
+   }
+  }
+ ]
+}

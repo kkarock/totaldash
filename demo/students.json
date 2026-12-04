@@ -1,0 +1,638 @@
+{
+  "meta": {
+    "generatedAt": "2026-12-03T00:31:05.133Z",
+    "note": "데모용 가짜 데이터 — 실제 학생과 무관"
+  },
+  "students": [
+    {
+      "id": "2101",
+      "name": "가상학생11",
+      "gender": "남",
+      "cls": 1,
+      "no": 1,
+      "birth": "091300",
+      "phone": "010-0000-0000",
+      "parent1": "010-1111-1111",
+      "parent2": null,
+      "address": "가상시 가상로 1",
+      "commute": "기숙사",
+      "dream": "연구원",
+      "likeSubject": "과학",
+      "dislikeSubject": "국어",
+      "wantSelf": "가상대/가상학과",
+      "favorite": "독서",
+      "dislike": "없음",
+      "strength": "성실함",
+      "weakness": "늦잠",
+      "hopes": [
+        {
+          "rank": 1,
+          "univ": "예시대학교",
+          "major": "경영학과",
+          "type": "종합전형"
+        },
+        {
+          "rank": 2,
+          "univ": "샘플대학교",
+          "major": "화학과",
+          "type": "교과전형"
+        }
+      ]
+    },
+    {
+      "id": "2102",
+      "name": "가상학생12",
+      "gender": "여",
+      "cls": 1,
+      "no": 2,
+      "birth": "091301",
+      "phone": "010-0000-0000",
+      "parent1": "010-1111-1111",
+      "parent2": null,
+      "address": "가상시 가상로 1",
+      "commute": "버스",
+      "dream": "외교관",
+      "likeSubject": "수학",
+      "dislikeSubject": "국어",
+      "wantSelf": "가상대/가상학과",
+      "favorite": "독서",
+      "dislike": "없음",
+      "strength": "성실함",
+      "weakness": "늦잠",
+      "hopes": [
+        {
+          "rank": 1,
+          "univ": "예시대학교",
+          "major": "경영학과",
+          "type": "종합전형"
+        },
+        {
+          "rank": 2,
+          "univ": "샘플대학교",
+          "major": "화학과",
+          "type": "교과전형"
+        }
+      ]
+    },
+    {
+      "id": "2103",
+      "name": "가상학생13",
+      "gender": "여",
+      "cls": 1,
+      "no": 3,
+      "birth": "091302",
+      "phone": "010-0000-0000",
+      "parent1": "010-1111-1111",
+      "parent2": null,
+      "address": "가상시 가상로 1",
+      "commute": "버스",
+      "dream": "외교관",
+      "likeSubject": "영어",
+      "dislikeSubject": "국어",
+      "wantSelf": "가상대/가상학과",
+      "favorite": "독서",
+      "dislike": "없음",
+      "strength": "성실함",
+      "weakness": "늦잠",
+      "hopes": [
+        {
+          "rank": 1,
+          "univ": "예시대학교",
+          "major": "생명과학과",
+          "type": "종합전형"
+        },
+        {
+          "rank": 2,
+          "univ": "샘플대학교",
+          "major": "화학과",
+          "type": "교과전형"
+        }
+      ]
+    },
+    {
+      "id": "2104",
+      "name": "가상학생14",
+      "gender": "여",
+      "cls": 1,
+      "no": 4,
+      "birth": "091303",
+      "phone": "010-0000-0000",
+      "parent1": "010-1111-1111",
+      "parent2": null,
+      "address": "가상시 가상로 1",
+      "commute": "버스",
+      "dream": "외교관",
+      "likeSubject": "영어",
+      "dislikeSubject": "국어",
+      "wantSelf": "가상대/가상학과",
+      "favorite": "독서",
+      "dislike": "없음",
+      "strength": "성실함",
+      "weakness": "늦잠",
+      "hopes": [
+        {
+          "rank": 1,
+          "univ": "예시대학교",
+          "major": "생명과학과",
+          "type": "종합전형"
+        },
+        {
+          "rank": 2,
+          "univ": "샘플대학교",
+          "major": "화학과",
+          "type": "교과전형"
+        }
+      ]
+    },
+    {
+      "id": "2105",
+      "name": "가상학생15",
+      "gender": "여",
+      "cls": 1,
+      "no": 5,
+      "birth": "091304",
+      "phone": "010-0000-0000",
+      "parent1": "010-1111-1111",
+      "parent2": null,
+      "address": "가상시 가상로 1",
+      "commute": "기숙사",
+      "dream": "개발자",
+      "likeSubject": "수학",
+      "dislikeSubject": "사회",
+      "wantSelf": "가상대/가상학과",
+      "favorite": "독서",
+      "dislike": "없음",
+      "strength": "성실함",
+      "weakness": "늦잠",
+      "hopes": [
+        {
+          "rank": 1,
+          "univ": "예시대학교",
+          "major": "생명과학과",
+          "type": "종합전형"
+        },
+        {
+          "rank": 2,
+          "univ": "샘플대학교",
+          "major": "화학과",
+          "type": "교과전형"
+        }
+      ]
+    },
+    {
+      "id": "2106",
+      "name": "가상학생16",
+      "gender": "여",
+      "cls": 1,
+      "no": 6,
+      "birth": "091305",
+      "phone": "010-0000-0000",
+      "parent1": "010-1111-1111",
+      "parent2": null,
+      "address": "가상시 가상로 1",
+      "commute": "기숙사",
+      "dream": "개발자",
+      "likeSubject": "과학",
+      "dislikeSubject": "국어",
+      "wantSelf": "가상대/가상학과",
+      "favorite": "독서",
+      "dislike": "없음",
+      "strength": "성실함",
+      "weakness": "늦잠",
+      "hopes": [
+        {
+          "rank": 1,
+          "univ": "예시대학교",
+          "major": "컴퓨터공학과",
+          "type": "종합전형"
+        },
+        {
+          "rank": 2,
+          "univ": "샘플대학교",
+          "major": "화학과",
+          "type": "교과전형"
+        }
+      ]
+    },
+    {
+      "id": "2201",
+      "name": "가상학생21",
+      "gender": "여",
+      "cls": 2,
+      "no": 1,
+      "birth": "091306",
+      "phone": "010-0000-0000",
+      "parent1": "010-1111-1111",
+      "parent2": null,
+      "address": "가상시 가상로 1",
+      "commute": "버스",
+      "dream": "연구원",
+      "likeSubject": "영어",
+      "dislikeSubject": "사회",
+      "wantSelf": "가상대/가상학과",
+      "favorite": "독서",
+      "dislike": "없음",
+      "strength": "성실함",
+      "weakness": "늦잠",
+      "hopes": [
+        {
+          "rank": 1,
+          "univ": "예시대학교",
+          "major": "컴퓨터공학과",
+          "type": "종합전형"
+        },
+        {
+          "rank": 2,
+          "univ": "샘플대학교",
+          "major": "화학과",
+          "type": "교과전형"
+        }
+      ]
+    },
+    {
+      "id": "2202",
+      "name": "가상학생22",
+      "gender": "남",
+      "cls": 2,
+      "no": 2,
+      "birth": "091307",
+      "phone": "010-0000-0000",
+      "parent1": "010-1111-1111",
+      "parent2": null,
+      "address": "가상시 가상로 1",
+      "commute": "버스",
+      "dream": "교사",
+      "likeSubject": "과학",
+      "dislikeSubject": "사회",
+      "wantSelf": "가상대/가상학과",
+      "favorite": "독서",
+      "dislike": "없음",
+      "strength": "성실함",
+      "weakness": "늦잠",
+      "hopes": [
+        {
+          "rank": 1,
+          "univ": "예시대학교",
+          "major": "컴퓨터공학과",
+          "type": "종합전형"
+        },
+        {
+          "rank": 2,
+          "univ": "샘플대학교",
+          "major": "화학과",
+          "type": "교과전형"
+        }
+      ]
+    },
+    {
+      "id": "2203",
+      "name": "가상학생23",
+      "gender": "여",
+      "cls": 2,
+      "no": 3,
+      "birth": "091308",
+      "phone": "010-0000-0000",
+      "parent1": "010-1111-1111",
+      "parent2": null,
+      "address": "가상시 가상로 1",
+      "commute": "버스",
+      "dream": "연구원",
+      "likeSubject": "과학",
+      "dislikeSubject": "사회",
+      "wantSelf": "가상대/가상학과",
+      "favorite": "독서",
+      "dislike": "없음",
+      "strength": "성실함",
+      "weakness": "늦잠",
+      "hopes": [
+        {
+          "rank": 1,
+          "univ": "예시대학교",
+          "major": "경영학과",
+          "type": "종합전형"
+        },
+        {
+          "rank": 2,
+          "univ": "샘플대학교",
+          "major": "화학과",
+          "type": "교과전형"
+        }
+      ]
+    },
+    {
+      "id": "2204",
+      "name": "가상학생24",
+      "gender": "여",
+      "cls": 2,
+      "no": 4,
+      "birth": "091309",
+      "phone": "010-0000-0000",
+      "parent1": "010-1111-1111",
+      "parent2": null,
+      "address": "가상시 가상로 1",
+      "commute": "기숙사",
+      "dream": "개발자",
+      "likeSubject": "과학",
+      "dislikeSubject": "국어",
+      "wantSelf": "가상대/가상학과",
+      "favorite": "독서",
+      "dislike": "없음",
+      "strength": "성실함",
+      "weakness": "늦잠",
+      "hopes": [
+        {
+          "rank": 1,
+          "univ": "예시대학교",
+          "major": "생명과학과",
+          "type": "종합전형"
+        },
+        {
+          "rank": 2,
+          "univ": "샘플대학교",
+          "major": "화학과",
+          "type": "교과전형"
+        }
+      ]
+    },
+    {
+      "id": "2205",
+      "name": "가상학생25",
+      "gender": "여",
+      "cls": 2,
+      "no": 5,
+      "birth": "091310",
+      "phone": "010-0000-0000",
+      "parent1": "010-1111-1111",
+      "parent2": null,
+      "address": "가상시 가상로 1",
+      "commute": "도보",
+      "dream": "의사",
+      "likeSubject": "과학",
+      "dislikeSubject": "국어",
+      "wantSelf": "가상대/가상학과",
+      "favorite": "독서",
+      "dislike": "없음",
+      "strength": "성실함",
+      "weakness": "늦잠",
+      "hopes": [
+        {
+          "rank": 1,
+          "univ": "예시대학교",
+          "major": "컴퓨터공학과",
+          "type": "종합전형"
+        },
+        {
+          "rank": 2,
+          "univ": "샘플대학교",
+          "major": "화학과",
+          "type": "교과전형"
+        }
+      ]
+    },
+    {
+      "id": "2206",
+      "name": "가상학생26",
+      "gender": "여",
+      "cls": 2,
+      "no": 6,
+      "birth": "091311",
+      "phone": "010-0000-0000",
+      "parent1": "010-1111-1111",
+      "parent2": null,
+      "address": "가상시 가상로 1",
+      "commute": "기숙사",
+      "dream": "개발자",
+      "likeSubject": "과학",
+      "dislikeSubject": "국어",
+      "wantSelf": "가상대/가상학과",
+      "favorite": "독서",
+      "dislike": "없음",
+      "strength": "성실함",
+      "weakness": "늦잠",
+      "hopes": [
+        {
+          "rank": 1,
+          "univ": "예시대학교",
+          "major": "경영학과",
+          "type": "종합전형"
+        },
+        {
+          "rank": 2,
+          "univ": "샘플대학교",
+          "major": "화학과",
+          "type": "교과전형"
+        }
+      ]
+    },
+    {
+      "id": "2301",
+      "name": "가상학생31",
+      "gender": "여",
+      "cls": 3,
+      "no": 1,
+      "birth": "091312",
+      "phone": "010-0000-0000",
+      "parent1": "010-1111-1111",
+      "parent2": null,
+      "address": "가상시 가상로 1",
+      "commute": "도보",
+      "dream": "연구원",
+      "likeSubject": "수학",
+      "dislikeSubject": "국어",
+      "wantSelf": "가상대/가상학과",
+      "favorite": "독서",
+      "dislike": "없음",
+      "strength": "성실함",
+      "weakness": "늦잠",
+      "hopes": [
+        {
+          "rank": 1,
+          "univ": "예시대학교",
+          "major": "컴퓨터공학과",
+          "type": "종합전형"
+        },
+        {
+          "rank": 2,
+          "univ": "샘플대학교",
+          "major": "화학과",
+          "type": "교과전형"
+        }
+      ]
+    },
+    {
+      "id": "2302",
+      "name": "가상학생32",
+      "gender": "남",
+      "cls": 3,
+      "no": 2,
+      "birth": "091313",
+      "phone": "010-0000-0000",
+      "parent1": "010-1111-1111",
+      "parent2": null,
+      "address": "가상시 가상로 1",
+      "commute": "기숙사",
+      "dream": "연구원",
+      "likeSubject": "과학",
+      "dislikeSubject": "사회",
+      "wantSelf": "가상대/가상학과",
+      "favorite": "독서",
+      "dislike": "없음",
+      "strength": "성실함",
+      "weakness": "늦잠",
+      "hopes": [
+        {
+          "rank": 1,
+          "univ": "예시대학교",
+          "major": "컴퓨터공학과",
+          "type": "종합전형"
+        },
+        {
+          "rank": 2,
+          "univ": "샘플대학교",
+          "major": "화학과",
+          "type": "교과전형"
+        }
+      ]
+    },
+    {
+      "id": "2303",
+      "name": "가상학생33",
+      "gender": "여",
+      "cls": 3,
+      "no": 3,
+      "birth": "091314",
+      "phone": "010-0000-0000",
+      "parent1": "010-1111-1111",
+      "parent2": null,
+      "address": "가상시 가상로 1",
+      "commute": "도보",
+      "dream": "의사",
+      "likeSubject": "과학",
+      "dislikeSubject": "국어",
+      "wantSelf": "가상대/가상학과",
+      "favorite": "독서",
+      "dislike": "없음",
+      "strength": "성실함",
+      "weakness": "늦잠",
+      "hopes": [
+        {
+          "rank": 1,
+          "univ": "예시대학교",
+          "major": "경영학과",
+          "type": "종합전형"
+        },
+        {
+          "rank": 2,
+          "univ": "샘플대학교",
+          "major": "화학과",
+          "type": "교과전형"
+        }
+      ]
+    },
+    {
+      "id": "2304",
+      "name": "가상학생34",
+      "gender": "여",
+      "cls": 3,
+      "no": 4,
+      "birth": "091315",
+      "phone": "010-0000-0000",
+      "parent1": "010-1111-1111",
+      "parent2": null,
+      "address": "가상시 가상로 1",
+      "commute": "도보",
+      "dream": "의사",
+      "likeSubject": "영어",
+      "dislikeSubject": "사회",
+      "wantSelf": "가상대/가상학과",
+      "favorite": "독서",
+      "dislike": "없음",
+      "strength": "성실함",
+      "weakness": "늦잠",
+      "hopes": [
+        {
+          "rank": 1,
+          "univ": "예시대학교",
+          "major": "경영학과",
+          "type": "종합전형"
+        },
+        {
+          "rank": 2,
+          "univ": "샘플대학교",
+          "major": "화학과",
+          "type": "교과전형"
+        }
+      ]
+    },
+    {
+      "id": "2305",
+      "name": "가상학생35",
+      "gender": "남",
+      "cls": 3,
+      "no": 5,
+      "birth": "091316",
+      "phone": "010-0000-0000",
+      "parent1": "010-1111-1111",
+      "parent2": null,
+      "address": "가상시 가상로 1",
+      "commute": "버스",
+      "dream": "의사",
+      "likeSubject": "영어",
+      "dislikeSubject": "사회",
+      "wantSelf": "가상대/가상학과",
+      "favorite": "독서",
+      "dislike": "없음",
+      "strength": "성실함",
+      "weakness": "늦잠",
+      "hopes": [
+        {
+          "rank": 1,
+          "univ": "예시대학교",
+          "major": "경영학과",
+          "type": "종합전형"
+        },
+        {
+          "rank": 2,
+          "univ": "샘플대학교",
+          "major": "화학과",
+          "type": "교과전형"
+        }
+      ]
+    },
+    {
+      "id": "2306",
+      "name": "가상학생36",
+      "gender": "남",
+      "cls": 3,
+      "no": 6,
+      "birth": "091317",
+      "phone": "010-0000-0000",
+      "parent1": "010-1111-1111",
+      "parent2": null,
+      "address": "가상시 가상로 1",
+      "commute": "도보",
+      "dream": "의사",
+      "likeSubject": "영어",
+      "dislikeSubject": "사회",
+      "wantSelf": "가상대/가상학과",
+      "favorite": "독서",
+      "dislike": "없음",
+      "strength": "성실함",
+      "weakness": "늦잠",
+      "hopes": [
+        {
+          "rank": 1,
+          "univ": "예시대학교",
+          "major": "컴퓨터공학과",
+          "type": "종합전형"
+        },
+        {
+          "rank": 2,
+          "univ": "샘플대학교",
+          "major": "화학과",
+          "type": "교과전형"
+        }
+      ]
+    }
+  ]
+}
