@@ -58,39 +58,31 @@ function renderStudent() {
   const semSubj = (sem) => (G?.subjects || []).filter(x => x.sem === sem).map(x => esc(x.name)).join(', ');
   body.innerHTML = `
     <div class="rowflex" style="justify-content:space-between;margin-bottom:10px">
-      <h2 style="margin:0">${s.id} ${esc(s.name)} <span class="muted" style="font-size:14px">${esc(s.gender || '')}</span></h2>
+      <h2 class="stuname">${s.id} ${esc(s.name)} <span class="muted" style="font-size:16px">${esc(s.gender || '')}</span></h2>
       <button id="btnMemoAll" class="btn">메모정리</button>
     </div>
-    <div class="grid2">
-      <div class="card" data-item="인적사항">
+    <div class="stutop">
+      <div class="card compact" data-item="인적사항">
         <h3>인적사항</h3>
-        <dl class="kv">
-          <dt>학번</dt><dd>${s.id}</dd>
-          <dt>생년월일</dt><dd>${birthText(s.birth)}</dd>
-          <dt>학생 연락처</dt><dd>${dash(s.phone)}</dd>
-          <dt>보호자1</dt><dd>${dash(s.parent1)}</dd>
-          <dt>보호자2</dt><dd>${dash(s.parent2)}</dd>
-          <dt>주소</dt><dd>${dash(s.address)}</dd>
-          <dt>통학</dt><dd>${dash(s.commute)}</dd>
-          <dt>희망진로</dt><dd>${dash(s.dream)}</dd>
-          <dt>좋아하는 과목</dt><dd>${dash(s.likeSubject)}</dd>
-          <dt>싫어하는 과목</dt><dd>${dash(s.dislikeSubject)}</dd>
-          <dt>장점</dt><dd>${dash(s.strength)}</dd>
-          <dt>단점</dt><dd>${dash(s.weakness)}</dd>
-          <dt>좋아하는 것</dt><dd>${dash(s.favorite)}</dd>
-          <dt>싫어하는 것</dt><dd>${dash(s.dislike)}</dd>
+        <dl class="kv4">
+          <dt>생년월일</dt><dd>${birthText(s.birth)}</dd><dt>통학</dt><dd>${dash(s.commute)}</dd>
+          <dt>학생</dt><dd>${dash(s.phone)}</dd><dt>보호자1</dt><dd>${dash(s.parent1)}</dd>
+          <dt>보호자2</dt><dd>${dash(s.parent2)}</dd><dt></dt><dd></dd>
+          <dt>주소</dt><dd class="wide">${dash(s.address)}</dd>
+          <dt>희망진로</dt><dd class="wide">${dash(s.dream)}</dd>
+          <dt>좋아하는 과목</dt><dd>${dash(s.likeSubject)}</dd><dt>싫어하는 과목</dt><dd>${dash(s.dislikeSubject)}</dd>
+          <dt>장점</dt><dd>${dash(s.strength)}</dd><dt>단점</dt><dd>${dash(s.weakness)}</dd>
+          <dt>좋아하는 것</dt><dd>${dash(s.favorite)}</dd><dt>싫어하는 것</dt><dd>${dash(s.dislike)}</dd>
         </dl>
       </div>
-      <div>
-        <div class="card" id="hopeCard" data-item="희망대학·학과"></div>
-        <div class="card" data-item="학기별 선택과목">
-          <h3>학기별 선택과목</h3>
-          <dl class="kv">
-            <dt>1학년</dt><dd class="muted">공통과목 (과목별 내역은 학생부 처리 후 표시)</dd>
-            <dt>2학년 1학기</dt><dd>${semSubj('2-1') || dash()}</dd>
-            <dt>2학년 2학기</dt><dd>${semSubj('2-2-1차') || dash()}</dd>
-          </dl>
-        </div>
+      <div class="card" id="hopeCard" data-item="희망대학·학과"></div>
+      <div class="card" data-item="학기별 선택과목">
+        <h3>학기별 선택과목</h3>
+        <dl class="kv">
+          <dt>1학년</dt><dd class="muted">공통과목</dd>
+          <dt>2학년 1학기</dt><dd>${semSubj('2-1') || dash()}</dd>
+          <dt>2학년 2학기</dt><dd>${semSubj('2-2-1차') || dash()}</dd>
+        </dl>
       </div>
     </div>
     <div class="subtabs" id="stuTabs">${['내신', '모의고사', '생기부'].map(t => `<button data-sub="${t}" class="${t === sub ? 'active' : ''}">${t}</button>`).join('')}</div>
@@ -113,7 +105,7 @@ function renderHopes() {
       ${s.hopes.length ? s.hopes.map(h => `<tr><td>${h.rank}</td><td class="l">${dash(h.univ)}</td><td class="l">${dash(h.major)}</td><td>${dash(h.type)}</td></tr>`).join('') : '<tr><td colspan="4" class="muted">희망대학 미제출</td></tr>'}
     </tbody></table>
     ${s.wantSelf ? `<p class="src">인적사항 기재: ${esc(s.wantSelf)}</p>` : ''}
-    <h3 style="margin-top:12px">☆ 관심학과 <span class="sub">바로가기 탭에서 표시</span></h3>
+    <h3 style="margin-top:14px">☆ 관심학과 <span class="sub">바로가기 탭에서 표시</span></h3>
     ${st.length ? `<table class="t"><tbody>${st.map(o => `<tr><td class="l">★ ${esc(o['대학'])} ${esc(o['학과'])}</td><td class="muted">${esc(o['작성자이름'])} · ${esc(o['작성일시'].slice(0, 16))}${o._pending ? ' · <span class="tag warn">저장 대기</span>' : ''}</td><td><button class="btn small" data-unstar="${esc(o['대학'])}|${esc(o['학과'])}">해제</button></td></tr>`).join('')}</tbody></table>` : '<p class="muted">아직 표시된 관심학과가 없습니다.</p>'}`;
   $$('[data-unstar]', card).forEach(b => b.onclick = () => { const [u, d] = b.dataset.unstar.split('|'); toggleStar(s, u, d); });
 }
@@ -227,7 +219,7 @@ async function renderRecord(s, el) {
     el.innerHTML = `<div class="notice">이 학생의 학생부 자료가 아직 준비되지 않았습니다. 학생부 PDF가 드라이브 '학생부' 폴더에 올라오면 원본 보기와 정리 버전이 표시됩니다.</div>`;
     return;
   }
-  const tabs = ['원본 보기', '키워드', '탐구주제 정리', '역량별 정리', '심화 탐구주제 추천', '학과 추천'];
+  const tabs = ['원본 보기', '항목별 정리', '키워드', '탐구주제 정리','역량별 정리', '심화 탐구주제 추천', '학과 추천'];
   el.innerHTML = `<div class="subtabs small" id="recTabs">${tabs.map(t => `<button data-r="${t}" class="${t === recSub ? 'active' : ''}">${t}</button>`).join('')}</div><div id="recBody"></div>`;
   $('#recTabs', el).onclick = e => { const b = e.target.closest('[data-r]'); if (!b) return; recSub = b.dataset.r; $$('#recTabs button', el).forEach(x => x.classList.toggle('active', x === b)); setCtx({ tab: `학생검색 › 생기부 › ${recSub}`, item: '' }); drawRec(rec, $('#recBody', el)); };
   drawRec(rec, $('#recBody', el));
@@ -243,6 +235,8 @@ function drawRec(rec, el) {
     el.innerHTML = rec.pdfFileId
       ? `<iframe class="pdf" src="https://drive.google.com/file/d/${encodeURIComponent(rec.pdfFileId)}/preview" title="학생부 원본"></iframe><p class="src">드라이브 권한으로 열립니다. 보이지 않으면 브라우저에서 같은 학교 계정으로 구글에 로그인되어 있는지 확인하세요.</p>`
       : '<div class="notice">원본 PDF가 드라이브에 없습니다.</div>';
+  } else if (recSub === '항목별 정리') {
+    drawAreas(secs, el);
   } else if (recSub === '키워드') {
     const kws = rec.keywords || [];
     el.innerHTML = `
@@ -287,6 +281,48 @@ function drawRec(rec, el) {
     el.innerHTML = D.length ? D.map((d, i) => `<div class="card" data-item="생기부 › 학과 추천 ${esc(d.major)}"><h3>${i + 1}. ${esc(d.major)} <span class="sub">${esc(d.fit || '')}</span></h3><p>${esc(d.rationale || '')}</p>${(d.relatedCourses || []).length ? `<p class="src">관련 이수 과목: ${d.relatedCourses.map(esc).join(', ')}</p>` : ''}<h4 style="margin:6px 0 2px">근거가 된 생기부 내용</h4>${(d.evidence || []).map(x => quote(x)).join('')}</div>`).join('') : needs;
   }
   $$('table.t', el).forEach(makeSortable);
+}
+
+// ---------------- 생기부 › 항목별 정리 ----------------
+// 같은·비슷한 영역의 학생부 원문을 요약 없이 그대로 모아 보여줌 (예: 수학 → 1~3학년 수학 과목 세특 전부)
+const AREA_ORDER = ['국어', '수학', '영어', '사회', '과학', '기술·가정/정보', '제2외국어/한문', '체육', '예술', '기타',
+  '자율·자치활동', '동아리활동', '진로활동', '독서', '행동특성 및 종합의견'];
+const AREA_LABEL = { '제2외국어/한문': '한문·제2외국어', '기술·가정/정보': '기술·가정·정보', '행동특성 및 종합의견': '행특(종합의견)' };
+function areaOf(x) {
+  if (x.area === '교과') return /한문|일본어|중국어|독일어|프랑스어|스페인어|러시아어|아랍어|베트남어/.test(x.sub) ? '제2외국어/한문' : (x.group || '기타');
+  if (x.area === '창체') return x.sub === '자율활동' ? '자율·자치활동' : x.sub === '진로희망분야' ? '진로활동' : x.sub;
+  if (x.area === '독서') return '독서';
+  if (x.area === '행특') return '행동특성 및 종합의견';
+  return x.area || '기타';
+}
+let areaPick = null;
+function drawAreas(secs, el) {
+  const by = {};
+  secs.forEach((x, i) => { if ((x.text || '').trim()) (by[areaOf(x)] ??= []).push({ ...x, _i: i }); });
+  const keys = [...AREA_ORDER.filter(k => by[k]), ...Object.keys(by).filter(k => !AREA_ORDER.includes(k))];
+  if (!keys.length) { el.innerHTML = '<div class="notice">학생부 본문이 없습니다.</div>'; return; }
+  if (!by[areaPick]) areaPick = keys[0];
+  const isSubj = k => AREA_ORDER.indexOf(k) > -1 && AREA_ORDER.indexOf(k) < 10;
+  el.innerHTML = `<div class="areas">
+    <nav class="areanav">
+      <div class="navhead">교과 세특</div>${keys.filter(isSubj).map(btn).join('')}
+      <div class="navhead">창체·기타</div>${keys.filter(k => !isSubj(k)).map(btn).join('')}
+    </nav>
+    <div id="areaBody" class="areabody"></div></div>
+    <p class="src">학생부 원문을 그대로 옮긴 것입니다(요약 아님). 학년 순으로 나열합니다.</p>`;
+  function btn(k) { return `<button data-a="${esc(k)}" class="${k === areaPick ? 'active' : ''}">${esc(AREA_LABEL[k] || k)} <span class="n">${by[k].length}</span></button>`; }
+  const show = () => {
+    const list = by[areaPick].sort((a, b) => (a.grade || 9) - (b.grade || 9) || a._i - b._i);
+    const name = AREA_LABEL[areaPick] || areaPick;
+    $('#areaBody', el).innerHTML = `<div class="card" data-item="생기부 › 항목별 정리 › ${esc(name)}"><h3>${esc(name)} <span class="sub">${list.length}개 항목 · 원문 그대로</span></h3>
+      ${list.map(x => `<div class="areaitem"><div class="ahead">${x.grade ? `<span class="gr">${x.grade}학년</span>` : ''}<b>${esc(x.sub === '공통' ? '독서활동' : x.sub)}</b>${x.hours ? ` <span class="muted">${x.hours}시간</span>` : ''}</div><div class="atext">${esc(x.text)}</div></div>`).join('')}</div>`;
+  };
+  $('.areanav', el).onclick = e => {
+    const b = e.target.closest('[data-a]'); if (!b) return; areaPick = b.dataset.a;
+    $$('.areanav button', el).forEach(x => x.classList.toggle('active', x === b));
+    setCtx({ item: `생기부 › 항목별 정리 › ${AREA_LABEL[areaPick] || areaPick}` }); show();
+  };
+  show();
 }
 
 // ---------------- 메모정리 ----------------

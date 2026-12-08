@@ -160,4 +160,23 @@ function updateBanner(ev) {
   }
 }
 
+// ---------- 네모(카드)마다 다른 색 ----------
+// 화면에 보이는 순서대로 색을 돌려 붙여, 이웃한 네모끼리 색이 겹치지 않게 함
+const PALETTE = [
+  ['#2f6fde', '#f4f8ff', '#1c4fa8'], ['#e0682b', '#fff7f2', '#a6461a'], ['#1f9d74', '#f1faf6', '#136b4f'],
+  ['#8a4fd8', '#f8f4ff', '#5f2fa8'], ['#c23b6b', '#fff4f8', '#8f2148'], ['#1592a8', '#f0fafc', '#0d6575'], ['#b08900', '#fffaeb', '#7a5f00'],
+];
+let colorQueued = false;
+function colorCards() {
+  colorQueued = false;
+  for (const scope of document.querySelectorAll('#studentView, #shortcutView, #modalBody')) {
+    scope.querySelectorAll('.card').forEach((c, i) => {
+      const [cc, cs, ci] = PALETTE[i % PALETTE.length];
+      if (c.style.getPropertyValue('--cc') !== cc) { c.style.setProperty('--cc', cc); c.style.setProperty('--cs', cs); c.style.setProperty('--ci', ci); }
+    });
+  }
+}
+new MutationObserver(() => { if (!colorQueued) { colorQueued = true; requestAnimationFrame(colorCards); } })
+  .observe(document.body, { childList: true, subtree: true });
+
 boot();
