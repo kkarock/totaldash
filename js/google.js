@@ -96,6 +96,10 @@ export async function readJsonFile(fileId) {
   const r = await gfetch(`${DRIVE}/${fileId}?alt=media&supportsAllDrives=true`);
   return r.json();
 }
+export async function readBinaryFile(fileId) {
+  const r = await gfetch(`${DRIVE}/${fileId}?alt=media&supportsAllDrives=true`);
+  return r.arrayBuffer();
+}
 
 // ---------- Sheets ----------
 const SHEETS = 'https://sheets.googleapis.com/v4/spreadsheets';

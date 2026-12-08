@@ -2,6 +2,7 @@
 import { state, memos, stars, toggleStar, loadRecord, onChange } from './store.js';
 import { ctx, setCtx } from './ctx.js';
 import { esc, $, $$, fmt, dash, convert5to9, subjectGroup, GROUP_ORDER, lineChart, modal, makeSortable, highlight } from './ui.js';
+import { renderPages } from './pdfview.js';
 
 let root, sub = '내신';
 const S = () => state.data.students?.students || [];
@@ -231,6 +232,14 @@ const quote = (x, word) => `<div class="quote"><span class="loc">${esc(loc(x))}<
 function drawRec(rec, el) {
   const secs = rec.sections || [];
   const needs = '<div class="notice">정리 데이터가 아직 없습니다. (학생부 분석 후 채워집니다)</div>';
+  const STALE_TABS = ['탐구주제 정리', '역량별 정리', '심화 탐구주제 추천', '학과 추천'];
+  const stale = rec.notesStale && STALE_TABS.includes(recSub) ? `<div class="notice">${esc(rec.notesStale)}</div>` : '';
+  if (recSub === '원본 보기' && rec.classPdf) {
+    const c = rec.classPdf;
+    el.innerHTML = `<p class="src">원본: ${esc(rec.pdf?.file || '반별 학생부')} 중 이 학생 부분(${c.from}~${c.to}쪽, ${c.to - c.from + 1}쪽)만 표시합니다. 드라이브 권한으로 불러옵니다.</p><div class="pdfpages"><div class="empty">원본을 불러오는 중… (처음 열 때는 반 파일 전체를 받느라 몇 초 걸립니다)</div></div>`;
+    renderPages(c, $('.pdfpages', el));
+    return;
+  }
   if (recSub === '원본 보기') {
     el.innerHTML = rec.pdfFileId
       ? `<iframe class="pdf" src="https://drive.google.com/file/d/${encodeURIComponent(rec.pdfFileId)}/preview" title="학생부 원본"></iframe><p class="src">드라이브 권한으로 열립니다. 보이지 않으면 브라우저에서 같은 학교 계정으로 구글에 로그인되어 있는지 확인하세요.</p>`
@@ -252,7 +261,7 @@ function drawRec(rec, el) {
     $$('.kw', el).forEach(k => k.onclick = () => run(k.dataset.w));
   } else if (recSub === '탐구주제 정리') {
     const T = rec.topics || [];
-    if (!T.length) { el.innerHTML = needs; return; }
+    if (!T.length) { el.innerHTML = stale + needs; return; }
     const by = (f) => T.reduce((m, t) => ((m[f(t)] ??= []).push(t), m), {});
     const grades = by(t => t.grade);
     el.innerHTML = Object.keys(grades).sort().map(gr => `
@@ -267,7 +276,7 @@ function drawRec(rec, el) {
     });
   } else if (recSub === '역량별 정리') {
     const C = rec.competencies || [];
-    if (!C.length) { el.innerHTML = needs; return; }
+    if (!C.length) { el.innerHTML = stale + needs; return; }
     const FRAME = [['학업역량', ['학업성취도', '학업태도', '탐구력']], ['진로역량', ['전공(계열) 관련 교과 이수 노력', '전공(계열) 관련 교과 성취도', '진로 탐색 활동과 경험']], ['공동체역량', ['협업과 소통능력', '나눔과 배려', '성실성과 규칙준수', '리더십']]];
     el.innerHTML = '<p class="src">분류 기준: 학생부종합전형 평가요소 역량별 평가문항</p>' + FRAME.map(([c, items]) => `<div class="card"><h3>${c}</h3>${items.map(it => {
       const qs = C.filter(x => x.item === it);
@@ -280,6 +289,7 @@ function drawRec(rec, el) {
     const D = rec.majors || [];
     el.innerHTML = D.length ? D.map((d, i) => `<div class="card" data-item="생기부 › 학과 추천 ${esc(d.major)}"><h3>${i + 1}. ${esc(d.major)} <span class="sub">${esc(d.fit || '')}</span></h3><p>${esc(d.rationale || '')}</p>${(d.relatedCourses || []).length ? `<p class="src">관련 이수 과목: ${d.relatedCourses.map(esc).join(', ')}</p>` : ''}<h4 style="margin:6px 0 2px">근거가 된 생기부 내용</h4>${(d.evidence || []).map(x => quote(x)).join('')}</div>`).join('') : needs;
   }
+  if (stale) el.insertAdjacentHTML('afterbegin', stale);
   $$('table.t', el).forEach(makeSortable);
 }
 

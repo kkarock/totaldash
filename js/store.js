@@ -46,11 +46,15 @@ export async function loadRecord(id) {
   try {
     if (state.demo) {
       const r = await fetch(`demo/records/${id}.json`); rec = r.ok ? await r.json() : null;
+      if (rec?.pdf) rec.classPdf = { url: `demo/${rec.pdf.file}`, from: rec.pdf.from, to: rec.pdf.to };
     } else if (state.recordFolder) {
       if (!state.recordFiles) state.recordFiles = await G.listFolder(state.recordFolder);
       const j = state.recordFiles.find(f => f.name === `${id}.json`);
       const pdf = state.recordFiles.find(f => f.name.startsWith(id) && f.name.toLowerCase().endsWith('.pdf'));
       rec = j ? await G.readJsonFile(j.id) : null;
+      // 반별 PDF(예: '2-1 생기부 전체.pdf')가 있으면 그 파일의 이 학생 쪽만 보여줌. 없으면 예전 개인별 PDF
+      const cls = rec?.pdf && state.recordFiles.find(f => f.name === rec.pdf.file);
+      if (cls) rec.classPdf = { id: cls.id, from: rec.pdf.from, to: rec.pdf.to };
       if (rec && pdf) rec.pdfFileId = pdf.id;
       if (!rec && pdf) rec = { pdfFileId: pdf.id };
     }
