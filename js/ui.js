@@ -30,12 +30,13 @@ const GROUPS = [
   ['과학', /물리|화학|생명|지구|과학|역학|물질|세포|에너지/],
   ['사회', /지리|역사|세계사|사회|윤리|정치|법|경제|한국사/],
   ['예체능', /체육|음악|미술|운동|스포츠|예술/],
+  ['정보', /정보/],
 ];
 export function subjectGroup(name) {
   for (const [g, re] of GROUPS) if (re.test(name)) return g;
   return '기타';
 }
-export const GROUP_ORDER = ['국어', '수학', '영어', '사회', '과학', '제2외국어', '예체능', '기타'];
+export const GROUP_ORDER = ['국어', '수학', '영어', '사회', '과학', '정보', '제2외국어', '예체능', '기타'];
 
 // 정렬 가능한 표: 머리글 클릭 시 정렬
 export function makeSortable(table) {

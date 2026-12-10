@@ -117,6 +117,11 @@ function renderSub(s) {
   else if (sub === '모의고사') el.innerHTML = mockHtml(s);
   else { el.innerHTML = '<div class="empty">학생부 정보를 불러오는 중…</div>'; renderRecord(s, el); }
   $$('table.t', el).forEach(makeSortable);
+  // 과목별 성적: 학기 거르기
+  $$('[data-semf]', el).forEach(b => b.onclick = () => {
+    $$('[data-semf]', el).forEach(x => x.classList.toggle('active', x === b));
+    $$('#subjTable tbody tr', el).forEach(tr => tr.classList.toggle('hidden', b.dataset.semf !== '전체' && tr.dataset.sem !== b.dataset.semf));
+  });
 }
 
 // ---------------- 내신 ----------------
@@ -129,12 +134,16 @@ function gradesHtml(s) {
     ['2학년 1학기 1차고사', G.sem['2-1-1차']], ['2학년 1학기 2차고사', G.sem['2-1-2차']], ['2학년 1학기 학기말', G.sem['2-1']],
     ['2학년 2학기 1차고사 (잠정)', G.sem['2-2-1차']],
   ];
+  const SEM_SORT = { '1-1': 1, '1-2': 2, '2-1': 3, '2-2-1차': 4 };
+  const semName = (k, short) => k === '2-2-1차' ? (short ? '2-2 1차*' : '2-2 1차(잠정)') : k;
+  const semKeys = Object.keys(SEM_SORT).filter(k => G.subjects.some(x => x.sem === k));
+  const subjRows = [...G.subjects].sort((a, b) => (SEM_SORT[a.sem] ?? 9) - (SEM_SORT[b.sem] ?? 9));
   const tLabel = T ? `${esc(T.label)}${T.teacherConfirmed ? '' : ' <span class="tag warn">교사 확인 전</span>'}` : '<span class="tag warn">환산표 없음</span>';
   // 교과별 추이 (학점 가중 평균 등급)
-  const sems = [['2-1', '2-1'], ['2-2-1차', '2-2 1차(잠정)']];
+  const sems = [['1-1', '1-1'], ['1-2', '1-2'], ['2-1', '2-1'], ['2-2-1차', '2-2 1차(잠정)']].filter(([k]) => G.subjects.some(x => x.sem === k));
   const grp = {};
   for (const x of G.subjects) {
-    if (x.grade === null) continue; const g = subjectGroup(x.name);
+    if (typeof x.grade !== 'number') continue; const g = subjectGroup(x.name);
     const k = (grp[g] ??= {}); const a = (k[x.sem] ??= { w: 0, s: 0 }); a.w += x.credits; a.s += x.grade * x.credits;
   }
   const groups = GROUP_ORDER.filter(g => grp[g]);
@@ -162,20 +171,21 @@ function gradesHtml(s) {
     </div>
     <div class="grid2">
       <div class="card" data-item="내신 › 교과별 추이">
-        <h3>교과별 추이 <span class="sub">학점 가중 평균 등급 · 1학년 과목별은 학생부 처리 후 추가</span></h3>
+        <h3>교과별 추이 <span class="sub">학점 가중 평균 등급(5등급제)</span></h3>
         <table class="t"><thead><tr><th class="l">교과</th>${sems.map(x => `<th>${x[1]}</th>`).join('')}</tr></thead><tbody>
           ${groups.map(g => `<tr><td class="l">${g}</td>${sems.map(([k]) => `<td>${dash(avg(g, k), 2)}</td>`).join('')}</tr>`).join('')}
         </tbody></table>
         ${chartGrp}
       </div>
       <div class="card" data-item="내신 › 과목별 성적">
-        <h3>과목별 성적</h3>
-        <div class="tablewrap"><table class="t"><thead><tr>
-          <th class="sortable" data-col="0">학기</th><th class="sortable" data-col="1">교과</th><th class="sortable l" data-col="2">과목</th><th class="sortable" data-col="3">학점</th><th class="sortable" data-col="4">원점수</th><th class="sortable" data-col="5">과목평균</th><th class="sortable" data-col="6">등급</th>
+        <h3>과목별 성적 <span class="sub">${subjRows.length}과목 · 표 안에서 스크롤 · 머리글을 누르면 정렬 · 성취도에 마우스를 올리면 분포비율</span></h3>
+        <div class="semfilter">${['전체', ...semKeys].map(k => `<button class="btn small${k === '전체' ? ' active' : ''}" data-semf="${k}">${k === '전체' ? '전체' : semName(k)}</button>`).join('')}</div>
+        <div class="tablewrap subjwrap"><table class="t" id="subjTable"><thead><tr>
+          <th class="sortable" data-col="0">학기</th><th class="sortable" data-col="1">교과</th><th class="sortable l" data-col="2">과목</th><th class="sortable" data-col="3">학점</th><th class="sortable" data-col="4">원점수</th><th class="sortable" data-col="5">과목평균</th><th class="sortable" data-col="6">성취도</th><th class="sortable" data-col="7">등급</th><th class="sortable" data-col="8">수강자</th><th class="l">비고</th>
         </tr></thead><tbody>
-          ${G.subjects.map(x => `<tr><td>${x.sem === '2-2-1차' ? '2-2 1차*' : x.sem}</td><td>${subjectGroup(x.name)}</td><td class="l">${esc(x.name)}</td><td>${x.credits}</td><td>${dash(x.score)}</td><td>${dash(x.courseAvg)}</td><td>${dash(x.grade)}</td></tr>`).join('')}
+          ${subjRows.map(x => `<tr data-sem="${x.sem}"><td data-v="${SEM_SORT[x.sem] ?? 9}">${semName(x.sem, true)}</td><td>${subjectGroup(x.name)}</td><td class="l">${esc(x.name)}</td><td>${x.credits}</td><td>${dash(x.score)}</td><td>${dash(x.courseAvg)}</td><td${x.dist ? ` title="성취도별 분포비율: ${esc(x.dist)}" class="hasdist"` : ''}>${dash(x.ach)}</td><td><b>${dash(x.grade)}</b></td><td>${dash(x.n)}</td><td class="l small">${[x.kind === '체육예술' ? '성취도만 산출' : '', x.kind === '교양' ? '이수(P)' : '', x.note ? esc(x.note) : '', x.recGrade != null ? `학생부 등급 ${x.recGrade}` : ''].filter(Boolean).join(' · ')}</td></tr>`).join('')}
         </tbody></table></div>
-        <p class="src">* 잠정(1차 정기시험)</p>
+        <p class="src">1학년 과목과 2학년 체육·예술·교양은 학생부 성적표, 2학년 일반과목은 성적 엑셀 · * 잠정(1차 정기시험)${G.semComputed ? ` · ${G.semComputed.join(', ')} 학기 평균은 학생부 과목 등급으로 계산` : ''}</p>
       </div>
     </div>`;
 }
@@ -184,26 +194,29 @@ function gradesHtml(s) {
 const AREAS = [['kor', '국어'], ['math', '수학'], ['eng', '영어'], ['hist', '한국사'], ['inq1', '탐구1'], ['inq2', '탐구2']];
 function mockHtml(s) {
   const M = state.data.mock; const mine = M?.students?.[s.id] || {};
-  const exams = (M?.exams || []);
+  const exams = [...(M?.exams || [])].sort((a, b) => String(a.key).localeCompare(String(b.key)));
   if (!exams.some(e => mine[e.key])) return '<div class="empty">모의고사 기록이 없습니다.</div>';
+  const when = e => (e.grade && e.month) ? `${e.grade}학년 ${e.month}월` : esc(e.label);
+  const hasG1 = exams.some(e => e.grade === 1);
   const cell = (o, k) => o?.[k] ?? null;
   const rows = exams.map(e => {
     const r = mine[e.key];
-    if (!r) return `<tr><td class="l">${esc(e.label)}</td><td colspan="17" class="muted">기록 없음</td></tr>`;
+    if (!r) return `<tr><td class="l"><b>${when(e)}</b></td><td colspan="13" class="muted">기록 없음(미응시 등)</td></tr>`;
     const sc = (a) => `<td>${dash(cell(r[a], 'raw'))}</td><td>${dash(cell(r[a], 'std'))}</td><td>${dash(cell(r[a], 'pct'))}</td><td><b>${dash(cell(r[a], 'grade'))}</b></td>`;
-    return `<tr><td class="l">${esc(e.label)}</td>${sc('kor')}${sc('math')}<td>${dash(cell(r.eng, 'raw'))}</td><td><b>${dash(cell(r.eng, 'grade'))}</b></td><td><b>${dash(cell(r.hist, 'grade'))}</b></td>
+    return `<tr><td class="l"><b>${when(e)}</b></td>${sc('kor')}${sc('math')}<td>${dash(cell(r.eng, 'raw'))}</td><td><b>${dash(cell(r.eng, 'grade'))}</b></td><td><b>${dash(cell(r.hist, 'grade'))}</b></td>
       <td>${esc(r.inq1?.subj || '')} ${dash(cell(r.inq1, 'pct'))}/<b>${dash(cell(r.inq1, 'grade'))}</b></td><td>${esc(r.inq2?.subj || '')} ${dash(cell(r.inq2, 'pct'))}/<b>${dash(cell(r.inq2, 'grade'))}</b></td></tr>`;
   }).join('');
-  const labels = exams.map(e => e.label.replace(' 학력평가', ''));
+  const labels = exams.map(e => (e.grade && e.month) ? `${e.grade}학년 ${e.month}월` : e.label.replace(' 학력평가', ''));
   const gradeChart = lineChart({ labels, series: AREAS.map(([k, n]) => ({ name: n, values: exams.map(e => mine[e.key]?.[k]?.grade ?? null) })), min: 1, max: 9, invert: true, yLabel: '등급' });
   const pctChart = lineChart({ labels, series: [['kor', '국어'], ['math', '수학'], ['inq1', '탐구1'], ['inq2', '탐구2']].map(([k, n]) => ({ name: n, values: exams.map(e => mine[e.key]?.[k]?.pct ?? null) })), min: 0, max: 100, yLabel: '백분위' });
   return `
     <div class="card" data-item="모의고사 › 회차별 성적">
-      <h3>회차별 성적 <span class="sub">원점수 / 표준점수 / 백분위 / 등급</span></h3>
+      <h3>회차별 성적 <span class="sub">전 회차 ${exams.length}회 · 원점수 / 표준점수 / 백분위 / 등급</span></h3>
       <div class="tablewrap"><table class="t"><thead>
-        <tr><th rowspan="2" class="l">회차</th><th colspan="4">국어</th><th colspan="4">수학</th><th colspan="2">영어</th><th>한국사</th><th>탐구1</th><th>탐구2</th></tr>
+        <tr><th rowspan="2" class="l">학년·월</th><th colspan="4">국어</th><th colspan="4">수학</th><th colspan="2">영어</th><th>한국사</th><th>탐구1</th><th>탐구2</th></tr>
         <tr><th>원</th><th>표</th><th>백</th><th>등</th><th>원</th><th>표</th><th>백</th><th>등</th><th>원</th><th>등</th><th>등</th><th>백/등</th><th>백/등</th></tr>
       </thead><tbody>${rows}</tbody></table></div>
+      ${hasG1 ? '' : '<p class="src">1학년 모의고사 성적 파일은 아직 등록되지 않았습니다(총망라 폴더에 없음). 파일이 들어오면 같은 표에 1학년 회차가 앞쪽에 추가됩니다.</p>'}
     </div>
     <div class="grid2">
       <div class="card" data-item="모의고사 › 영역별 등급 추이"><h3>영역별 등급 추이 <span class="sub">위로 갈수록 좋음</span></h3>${gradeChart}</div>
