@@ -183,9 +183,9 @@ function gradesHtml(s) {
         <div class="tablewrap subjwrap"><table class="t" id="subjTable"><thead><tr>
           <th class="sortable" data-col="0">학기</th><th class="sortable" data-col="1">교과</th><th class="sortable l" data-col="2">과목</th><th class="sortable" data-col="3">학점</th><th class="sortable" data-col="4">원점수</th><th class="sortable" data-col="5">과목평균</th><th class="sortable" data-col="6">성취도</th><th class="sortable" data-col="7">등급</th><th class="sortable" data-col="8">수강자</th><th class="l">비고</th>
         </tr></thead><tbody>
-          ${subjRows.map(x => `<tr data-sem="${x.sem}"><td data-v="${SEM_SORT[x.sem] ?? 9}">${semName(x.sem, true)}</td><td>${subjectGroup(x.name)}</td><td class="l">${esc(x.name)}</td><td>${x.credits}</td><td>${dash(x.score)}</td><td>${dash(x.courseAvg)}</td><td${x.dist ? ` title="성취도별 분포비율: ${esc(x.dist)}" class="hasdist"` : ''}>${dash(x.ach)}</td><td><b>${dash(x.grade)}</b></td><td>${dash(x.n)}</td><td class="l small">${[x.kind === '체육예술' ? '성취도만 산출' : '', x.kind === '교양' ? '이수(P)' : '', x.note ? esc(x.note) : '', x.recGrade != null ? `학생부 등급 ${x.recGrade}` : ''].filter(Boolean).join(' · ')}</td></tr>`).join('')}
+          ${subjRows.map(x => `<tr data-sem="${x.sem}"><td data-v="${SEM_SORT[x.sem] ?? 9}">${semName(x.sem, true)}</td><td>${subjectGroup(x.name)}</td><td class="l">${esc(x.name)}</td><td>${x.credits}</td><td>${dash(x.score)}</td><td>${dash(x.courseAvg)}</td><td${x.dist ? ` title="성취도별 분포비율: ${esc(x.dist)}" class="hasdist"` : ''}>${dash(x.ach)}</td><td><b>${dash(x.grade)}</b></td><td>${dash(x.n)}</td><td class="l small">${[x.kind === '체육예술' ? '성취도만 산출' : '', x.kind === '교양' ? '이수(P)' : '', x.note ? esc(x.note) : '', x.excelGrade != null ? `학생부 등급 적용(엑셀 ${x.excelGrade})` : ''].filter(Boolean).join(' · ')}</td></tr>`).join('')}
         </tbody></table></div>
-        <p class="src">1학년 과목과 2학년 체육·예술·교양은 학생부 성적표, 2학년 일반과목은 성적 엑셀 · * 잠정(1차 정기시험)${G.semComputed ? ` · ${G.semComputed.join(', ')} 학기 평균은 학생부 과목 등급으로 계산` : ''}</p>
+        <p class="src">1학년 과목과 2학년 체육·예술·교양은 학생부 성적표, 2학년 일반과목은 성적 엑셀(등급은 학생부 우선) · * 잠정(1차 정기시험)${G.semComputed ? ` · ${G.semComputed.join(', ')} 학기 평균은 학생부 과목 등급으로 계산` : ''}${G.excelValues ? ` · 학생부 등급 반영으로 다시 계산: ${Object.entries(G.excelValues).map(([k, v]) => `${k}(엑셀 ${v})`).join(', ')}` : ''}</p>
       </div>
     </div>`;
 }
