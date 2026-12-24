@@ -16,6 +16,7 @@ export function mountStudent(el) {
 }
 
 export function render() {
+  if (state.studentMode) { root.innerHTML = '<div id="stuBody"></div>'; renderStudent(); return; }
   const cls = [...new Set(S().map(s => s.cls))].sort();
   root.innerHTML = `
     <div class="searchbar">
@@ -60,7 +61,7 @@ function renderStudent() {
   body.innerHTML = `
     <div class="rowflex" style="justify-content:space-between;margin-bottom:10px">
       <h2 class="stuname">${s.id} ${esc(s.name)} <span class="muted" style="font-size:16px">${esc(s.gender || '')}</span></h2>
-      <button id="btnMemoAll" class="btn">메모정리</button>
+      ${state.studentMode ? '' : '<button id="btnMemoAll" class="btn">메모정리</button>'}
     </div>
     <div class="stutop">
       <div class="card compact" data-item="인적사항">
@@ -88,7 +89,7 @@ function renderStudent() {
     </div>
     <div class="subtabs" id="stuTabs">${['내신', '모의고사', '생기부'].map(t => `<button data-sub="${t}" class="${t === sub ? 'active' : ''}">${t}</button>`).join('')}</div>
     <div id="stuSub"></div>`;
-  $('#btnMemoAll', body).onclick = () => openMemoSummary(s);
+  if (!state.studentMode) $('#btnMemoAll', body).onclick = () => openMemoSummary(s);
   $('#stuTabs', body).onclick = e => {
     const b = e.target.closest('[data-sub]'); if (!b) return;
     sub = b.dataset.sub; $$('#stuTabs button', body).forEach(x => x.classList.toggle('active', x === b));
@@ -99,15 +100,18 @@ function renderStudent() {
 
 function renderHopes() {
   const s = byId(ctx.sid); const card = $('#hopeCard', root); if (!s || !card) return;
-  const st = stars(s.id);
+  const st = state.studentMode ? state.studentStars : stars(s.id);
+  const starList = state.studentMode
+    ? (st.length ? `<table class="t"><tbody>${st.map(o => `<tr><td class="l">★ ${esc(o.univ)} ${esc(o.dept || '')}</td></tr>`).join('')}</tbody></table>` : '<p class="muted">아직 표시된 관심학과가 없습니다.</p>')
+    : null;
   card.innerHTML = `
     <h3>희망대학·학과</h3>
     <table class="t"><thead><tr><th>지망</th><th class="l">대학</th><th class="l">학과</th><th>희망 전형</th></tr></thead><tbody>
       ${s.hopes.length ? s.hopes.map(h => `<tr><td>${h.rank}</td><td class="l">${dash(h.univ)}</td><td class="l">${dash(h.major)}</td><td>${dash(h.type)}</td></tr>`).join('') : '<tr><td colspan="4" class="muted">희망대학 미제출</td></tr>'}
     </tbody></table>
     ${s.wantSelf ? `<p class="src">인적사항 기재: ${esc(s.wantSelf)}</p>` : ''}
-    <h3 style="margin-top:14px">☆ 관심학과 <span class="sub">바로가기 탭에서 표시</span></h3>
-    ${st.length ? `<table class="t"><tbody>${st.map(o => `<tr><td class="l">★ ${esc(o['대학'])} ${esc(o['학과'])}</td><td class="muted">${esc(o['작성자이름'])} · ${esc(o['작성일시'].slice(0, 16))}${o._pending ? ' · <span class="tag warn">저장 대기</span>' : ''}</td><td><button class="btn small" data-unstar="${esc(o['대학'])}|${esc(o['학과'])}">해제</button></td></tr>`).join('')}</tbody></table>` : '<p class="muted">아직 표시된 관심학과가 없습니다.</p>'}`;
+    <h3 style="margin-top:14px">☆ 관심학과 <span class="sub">${state.studentMode ? '선생님이 표시' : '바로가기 탭에서 표시'}</span></h3>
+    ${starList ?? (st.length ? `<table class="t"><tbody>${st.map(o => `<tr><td class="l">★ ${esc(o['대학'])} ${esc(o['학과'])}</td><td class="muted">${esc(o['작성자이름'])} · ${esc(o['작성일시'].slice(0, 16))}${o._pending ? ' · <span class="tag warn">저장 대기</span>' : ''}</td><td><button class="btn small" data-unstar="${esc(o['대학'])}|${esc(o['학과'])}">해제</button></td></tr>`).join('')}</tbody></table>` : '<p class="muted">아직 표시된 관심학과가 없습니다.</p>')}`;
   $$('[data-unstar]', card).forEach(b => b.onclick = () => { const [u, d] = b.dataset.unstar.split('|'); toggleStar(s, u, d); });
 }
 

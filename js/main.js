@@ -1,5 +1,5 @@
 import * as G from './google.js';
-import { state, loadData, loadLog, onChange, addMemo, editMemo, deleteMemo, memos, flushPending, pendingCount } from './store.js';
+import { state, loadData, loadStudentData, loadLog, onChange, addMemo, editMemo, deleteMemo, memos, flushPending, pendingCount } from './store.js';
 import { ctx, setCtx, onCtx } from './ctx.js';
 import { $, $$, esc, closeModal } from './ui.js';
 import { mountStudent, render as renderStudent } from './student.js';
@@ -35,12 +35,22 @@ async function doLogin() {
   catch (e) { showLogin(e.message); }
 }
 
+// 학생 계정이면 학번, 아니면 null (데모: 주소 끝에 ?student=2101)
+function studentIdOf(email) {
+  if (state.demo) return new URLSearchParams(location.search).get('student');
+  const re = window.APP_CONFIG?.STUDENT_EMAIL;
+  const m = re && new RegExp(re, 'i').exec(email || '');
+  return m ? m[1] : null;
+}
+
 async function afterLogin() {
   try {
     if (!state.demo) {
       const u = await G.userInfo();
       state.me = { email: u.email, name: u.name || u.email };
     }
+    const sid = studentIdOf(state.me.email);
+    if (sid) return await afterStudentLogin(sid);
     $('#teacherName').textContent = `${state.me.name} 선생님`;
     $('#btnLogin').classList.add('hidden'); if (!state.demo) $('#btnLogout').classList.remove('hidden');
     $('#loginView').classList.add('hidden');
@@ -55,6 +65,27 @@ async function afterLogin() {
     $('#loading')?.remove();
     const denied = e.status === 403 || e.status === 404;
     showLogin(denied ? '이 계정은 대시보드 자료를 공유받지 않았습니다. 관리 선생님께 공유를 요청하세요.' : `자료를 불러오지 못했습니다: ${e.message}`);
+  }
+}
+
+// 학생 화면: 자기 정보만. 검색·바로가기·메모·새로고침 없음
+async function afterStudentLogin(sid) {
+  try {
+    document.body.classList.add('student-mode');
+    $('#teacherName').textContent = `${state.demo ? '데모 학생' : state.me.name} (${sid})`;
+    $('#btnLogin').classList.add('hidden'); if (!state.demo) $('#btnLogout').classList.remove('hidden');
+    $('#loginView').classList.add('hidden');
+    $('#main').insertAdjacentHTML('afterbegin', '<div id="loading" class="empty">자료를 불러오는 중…</div>');
+    await loadStudentData(sid);
+    $('#loading')?.remove();
+    setCtx({ sid, tab: '학생검색', item: '' });
+    if (!mounted) { mountStudent($('#studentView')); mounted = true; }
+    $('#studentView').classList.remove('hidden'); $('#shortcutView').classList.add('hidden');
+    renderStudent();
+  } catch (e) {
+    $('#loading')?.remove();
+    const denied = e.status === 403 || e.status === 404;
+    showLogin(denied ? '이 계정에 공유된 학생 자료가 아직 없습니다. 담임 선생님께 문의하세요.' : `자료를 불러오지 못했습니다: ${e.message}`);
   }
 }
 

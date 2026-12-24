@@ -14,6 +14,8 @@ export const state = {
   files: {},                // 드라이브 파일 이름 → id
   recordFolder: null,       // 학생부 하위 폴더 id
   log: [],                  // 시트 기록(파싱된 객체)
+  studentMode: false,       // 학생 계정으로 로그인: 자기 정보만
+  studentStars: [],         // 학생 화면의 ☆관심학과(학생 파일에 복사된 것)
   listeners: new Set(),
 };
 export const onChange = (fn) => state.listeners.add(fn);
@@ -36,6 +38,47 @@ export async function loadData() {
     const id = state.files[`${n}.json`];
     state.data[n] = id ? await G.readJsonFile(id) : null;
   }));
+}
+
+// ---------- 학생 화면 ----------
+// 학생 폴더(드라이브 '학생용/<학번>', 그 학생 계정에만 공유)의 '학생자료.json' 하나에 그 학생 정보만 들어 있다.
+export const STUDENT_FILE = '학생자료.json';
+export const STUDENT_PDF = '학생부.pdf';
+function applyStudentFile(j, sid) {
+  state.studentMode = true;
+  state.data.students = { meta: j.meta, students: [j.student] };
+  state.data.grades = j.grades ? { meta: j.grades.meta, students: { [sid]: j.grades.data } } : null;
+  state.data.mock = j.mock ? { meta: j.mock.meta, exams: j.mock.exams, students: { [sid]: j.mock.data } } : null;
+  state.data.conversion_table = j.conversion_table || null;
+  state.studentStars = j.stars || [];
+  recordCache[sid] = j.record || null;
+}
+export async function loadStudentData(sid) {
+  if (state.demo) {
+    // 데모: 가짜 데이터에서 학생 파일과 같은 모양을 만들어 시험 (주소 끝에 ?student=학번)
+    const get = async n => { try { return await (await fetch(`demo/${n}.json`)).json(); } catch { return null; } };
+    const [ss, gr, mk, ct] = await Promise.all(['students', 'grades', 'mock', 'conversion_table'].map(get));
+    const student = ss?.students?.find(s => s.id === sid);
+    if (!student) throw Object.assign(new Error('no student'), { status: 404 });
+    let record = null;
+    try { const r = await fetch(`demo/records/${sid}.json`); record = r.ok ? await r.json() : null; } catch { /* 없음 */ }
+    if (record?.pdf) record.classPdf = { url: `demo/${record.pdf.file}`, from: record.pdf.from, to: record.pdf.to };
+    applyStudentFile({ meta: ss.meta, student, grades: gr?.students?.[sid] ? { meta: gr.meta, data: gr.students[sid] } : null,
+      mock: mk ? { meta: mk.meta, exams: mk.exams, data: mk.students?.[sid] || {} } : null, conversion_table: ct, record, stars: [] }, sid);
+    return;
+  }
+  const files = await G.findByName(STUDENT_FILE);
+  for (const f of files) {
+    const j = await G.readJsonFile(f.id);
+    if (j?.student?.id !== sid) continue;
+    if (j.record?.pdf && f.parents?.[0]) {
+      const pdf = (await G.listFolder(f.parents[0])).find(x => x.name === STUDENT_PDF);
+      if (pdf) j.record.classPdf = { id: pdf.id, from: j.record.pdf.from, to: j.record.pdf.to };
+    }
+    applyStudentFile(j, sid);
+    return;
+  }
+  throw Object.assign(new Error('no student file'), { status: 404 });
 }
 
 // 학생별 생기부 정리 데이터 records/<학번>.json 과 원본 PDF

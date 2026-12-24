@@ -92,6 +92,12 @@ export async function listFolder(folderId) {
   } while (pageToken);
   return out;
 }
+// 이 계정이 볼 수 있는 파일 중 이름이 같은 것 (학생 화면: 자기 폴더의 파일만 보임)
+export async function findByName(name) {
+  const q = encodeURIComponent(`name='${name.replace(/'/g, "\\'")}' and trashed=false`);
+  const r = await gfetch(`${DRIVE}?q=${q}&fields=files(id,name,parents,modifiedTime)&pageSize=50&supportsAllDrives=true&includeItemsFromAllDrives=true`);
+  return (await r.json()).files || [];
+}
 export async function readJsonFile(fileId) {
   const r = await gfetch(`${DRIVE}/${fileId}?alt=media&supportsAllDrives=true`);
   return r.json();
