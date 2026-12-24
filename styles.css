@@ -151,3 +151,6 @@ iframe.pdf { width: 100%; height: 78vh; border: 1px solid var(--line); border-ra
 .areaitem .gr { background: var(--cc); color: #fff; border-radius: 10px; padding: 1px 9px; font-size: 13px; }
 .areaitem .atext { font-size: 16px; line-height: 1.75; white-space: pre-wrap; }
 @media (max-width: 800px) { .areas { grid-template-columns: 1fr; } .areanav { position: static; } }table.t td.hasdist { text-decoration: underline dotted; cursor: help; }
+
+/* 학생 화면: 자기 정보만 (검색·바로가기·메모·새로고침 숨김) */
+.student-mode #maintabs, .student-mode #btnRefresh, .student-mode #memoPanel { display: none !important; }

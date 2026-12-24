@@ -9,4 +9,7 @@ window.APP_CONFIG = {
   MEMO_SHEET_ID: '1xXFdfmdq8L40FnOKn06d1FXMjiKqpisnyRpfPN-TadQ',
   // 학교 구글 워크스페이스 도메인 (로그인 화면에서 학교 계정을 우선 제안)
   SCHOOL_DOMAIN: 'honam.hs.kr',
+  // 학생 계정 형식: 이 형식의 계정으로 로그인하면 '학생 화면'(자기 정보만)으로 열린다. 괄호 안이 학번.
+  // 실제로 볼 수 있는 범위는 드라이브 공유가 정한다(학생 폴더는 그 학생 계정에만 공유).
+  STUDENT_EMAIL: '^26hn(\\d{4})@honam\\.hs\\.kr$',
 };
